@@ -1,10 +1,101 @@
-# ForwardPulse 原始情报收割 — 2026-11-30 05:17:58
-# 共计 2 条来自 2 个信息源
+# ForwardPulse 原始情报收割 — 2026-11-30 17:52:17
+# 共计 21 条来自 7 个信息源
 
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-11-30 05:17]
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-11-30 16:40]
+标题: Here’s what you need to know about AI’s potential threat to encryption
+链接: https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/
+正文: MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have huge implications for encryption, data security, and geopolitics. The report sent the computer science world into a frenzy of speculation over the weekend, drawing comment from Elon Musk and warnings that financial data could be at risk. Others have urged caution in the absence of any evidence. What happened? Last week, the influential computer scientist and blogger Scott Aaronson posted that he was “virtually certain” the frontier AI labs Anthropic and OpenAI had one or more “bombshells” that could be relevant to cryptanalysis, the study of breaking codes. He said his analysis was based on multiple reliable sources. The story soon picked up steam, amplified by Elon Musk and others, and coalesced into a rumor that AI had made a breakthrough in the challenge of breaking numbers down into their smallest prime factors. For instance, the prime factors of 15 are 3 and 5.&nbsp; This is easy to do with small numbers, but it grows rapidly more difficult as the number gets bigger: With current technology and the best algorithm available, factoring the 617-digit numbers used in standard RSA keys would take longer than the age of the universe. That could be about to change. Why does this matter? The difficulty of factoring large numbers is the key to RSA encryption, which underpins the security of many online systems. In simple terms, it works like this: Every RSA key starts with two large secret prime numbers, which are multiplied together to create a public key. That public key can be used to lock messages, but only someone who knows the original prime numbers can unlock those messages or create valid digital signatures. Mu
+
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-11-30 13:10]
+标题: The Download: AI’s prediction revolution and Starlink’s Iran controversy
+链接: https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/
+正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter Grace Huckins explores whether we will ever gain new insights from neural networks—or whether they will remain forever obscure to us. Even if we do manage to extract fundamental physical laws from neural networks, that knowledge still might not advance our scientific understanding. What happens if the methods and solutions that neural networks learn don’t make any sense to us?&nbsp;&nbsp; Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously. “In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore,” says Mario Krenn, who studies the use of AI in physics at the University of Tübingen.Read the full excerpt ahead of the book’s publication on Thursday. The must-reads I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology. 1 Iran reportedly used Starlink to help attack US forcesElon Musk was allegedly furious when he found out earlier this year. (WP $)+ SpaceX called the report &#8220;patently false.&#8221; (CNBC)+ Democrats want Musk to testify about the claims. (The Times $)+ Starlink repair shops keep Ukraine connected. (MIT Technology Review) 2 OpenAI has counter-sued Apple over alleged theft of trade secretsIt says an ex-employee took its device plans back to Apple. (BBC)+ And that Apple pressured suppliers to shun its devices. (Bloomberg $)+ OpenAI is also fighting Indian copyright claims over AI training. (Reuters $) 3 Scientists may have discovered a mysterious lost human speciesThey unearthed teeth that don&#8217;t match any known human. (404 Media)+ N
+
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-11-30 13:00]
+标题: Greater Zurich: A frontier lab for physical AI
+链接: https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/
+正文: Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without breaking it is the real challenge of physical AI. That is where Greater Zurich comes in. Many regions do robotics research, but few close the loop. In Greater Zurich, an idea can travel from a university whiteboard into simulation, on to a precision workshop, and out to a factory or an Alpine slope, with experts nearby for every step. That loop spans more than just Switzerland&#8217;s biggest city. The Greater Zurich Area stretches from Schaffhausen on the German border to Ticino south of the Alps, across ten administrative divisions, or cantons (Aargau, Glarus, Graubünden, Schaffhausen, Schwyz, Solothurn, Ticino, Uri, Zug, and Zurich). The density is remarkable. This area is home to 68 of Switzerland&#8217;s 109 core robotics companies, 57 of them in the canton of Zurich alone, according to Raiffeisen Economic Research. Even Hollywood comes to Greater Zurich. Disney taught its robotic Olaf character to walk like its animated self for Disneyland Paris using Newton, a physics engine co-developed by Disney Research, NVIDIA, and Google DeepMind—all three groups have research teams in Greater Zurich. Learn: Teaching machines in the lab Follow a robot through Greater Zurich, and its journey begins in a lab. For example, at the University of Zurich, Davide Scaramuzza&#8217;s Robotics and Perception Group built Swift, an AI drone that beat world-champion human pilots. Next door, at ETH Zurich, the four-legged robot ANYmal taught itself to hike up a mountain. And consider ZHAW&#8217;s HERCULES (Humanoid Robots for Cleaning and Sterilization of Medical Equipment) project. It trains humanoids for work in hospital sterilization units, with machine lear
+
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-11-30 10:00]
+标题: AI learns from us. How can we learn from AI?
+链接: https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/
+正文: “Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural networks—or if they will remain forever obscure to us.&nbsp; — Mary Beth Griggs, science editor, MIT Technology Review Figuring out what a trained neural network has learned about a physical system is a mighty problem, and solving it would be a major step forward. But even if we do manage to extract fundamental physical laws from neural networks, that knowledge still might not advance our scientific understanding. What happens if the methods and solutions that neural networks learn don’t make any sense to us? Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously. “In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore,” says Mario Krenn, who studies the use of AI in physics at the University of Tübingen. “And the whole goal of physics is to understand everything from first principles. So it’s absolutely unacceptable.”&nbsp; Krenn is no fatalist about this scenario, which he calls the “dystopia of future science.” We’ll be okay, he says, as long as we develop tools that can help us break down those mind-boggling solutions into manageable chunks – tools that may very well be AI-based themselves. In principle, that might not be different from how humans teach each other. A student who has never taken an algebra class has almost no hope of understanding the solution to a linear equation the first time they see one, but with the help of a skilled math teacher, they can find their way to solving for x in no time. But the teacher and stud
+
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-11-30 16:17]
+标题: Introducing Olmicro: Small, efficient hybrid models built in the open
+链接: https://huggingface.co/blog/allenai/olmicro
+
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-11-30 15:10]
+标题: Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion
+链接: https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
+
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-11-30 13:56]
+标题: AutoFA: Towards Targeted AI Improvement
+链接: https://huggingface.co/blog/nvidia/autofa
+
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-11-30 11:16]
+标题: Edge AI in wonderland
+链接: https://huggingface.co/blog/Arm/edge-ai-in-wonderland
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 17:30]
+标题: GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档
+链接: https://aihot.news/items/a2cu897elot1wbp3w267u0hgz
+正文: GitHub Copilot code review 用多个独立互补的审查智能体重建了 Lite 和 Balanced 档位，并推出面向高风险 pull request 的 Max 档。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a2cu897elot1wbp3w267u0hgz
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 16:17]
+标题: Philipp Schmid 解析 Agent Swarm 的四个核心组件与 /swarm 实践用法
+链接: https://aihot.news/items/ig40do47hlh31oipt4ok5z5ei
+正文: Philipp Schmid 长文解析 agent swarm 与传统 sub-agent 的区别：多个智能体并行围绕一个目标协作，而非单个编排器分发固定子任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ig40do47hlh31oipt4ok5z5ei
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 12:00]
+标题: Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）
+链接: https://aihot.news/items/t3z2660xynyi9i8muqb28juns
+正文: Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clipstral），参数量 1.24B，将图像、视频和多语言文本统一嵌入共享向量空间，在 4B 参数以内的开放模型中取得最强的图像与视频检索表现。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t3z2660xynyi9i8muqb28juns
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 08:00]
+标题: Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸
+链接: https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd
+正文: Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文，65,536 token 时上下文内存约 1.55 GiB，远低于同等全注意力模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 00:00]
+标题: Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动
+链接: https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i
+正文: Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。 🔗 阅读原文 via AIHOT · https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 00:00]
+标题: Recraft 插件接入 ChatGPT 实测：SVG 文件、样式与编辑用法指南
+链接: https://aihot.news/items/ux2sidx0opsjrf2ww3hzr4xsj
+正文: Recraft 发布在 ChatGPT 中使用 Recraft 插件的教程，作者于 2026 年 11 月 30 日在免费 ChatGPT 账号上完成安装并运行六条请求。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ux2sidx0opsjrf2ww3hzr4xsj
+
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-11-30 13:39]
+标题: Bill Ackman sees a ‘bull run’ to end 2026
+链接: https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html
+正文: Here's why Pershing Square's Bill Ackman sees a strong finish to end the year
+
+[来源: McKinsey] [分类: 科技前沿] [时间: 2026-11-30 00:00]
+标题: The pharma operations reset: Choosing what matters
+链接: https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters
+正文: Faster launches, regionalized networks, and AI are expanding pharma’s operational agenda. Portfolio economics can help leaders concentrate capital, talent, and attention.
+
+[来源: McKinsey] [分类: 科技前沿] [时间: 2026-11-30 00:00]
+标题: How M Group built a platform-led operating model to deliver better and faster outcomes for its clients
+链接: https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients
+正文: Working with McKinsey, UK infrastructure services company M Group redesigned its operating model to improve productivity, service quality, and scalability. By standardizing operational support while preserving local flexibility, the company is delivering better outcomes for clients and creating a foundation for automation and AI.
+
+[来源: McKinsey] [分类: 科技前沿] [时间: 2026-11-30 00:00]
+标题: State of Fashion 2027: Designing the next wave of growth
+链接: https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion
+正文: In a low-growth 2027, there are still emerging demand pockets, from hot spot US cities to Gen Z's small splurges, while AI makes it cheaper than ever for new brands to compete.
+
+[来源: McKinsey] [分类: 科技前沿] [时间: 2026-11-30 00:00]
+标题: How cash optimization can make AI pay for itself
+链接: https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself
+正文: Manufacturers don’t have to choose between protecting the balance sheet and investing in AI. The technology itself can help free up cash—and fund the next wave of AI and automation.
+
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-11-30 17:52]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-11-30 05:17]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-11-30 17:52]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
