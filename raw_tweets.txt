@@ -1,5 +1,10 @@
-# ForwardPulse 原始情报收割 — 2026-11-30 17:52:17
-# 共计 21 条来自 7 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-01 08:10:36
+# 共计 22 条来自 6 个信息源
+
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-11-30 18:19]
+标题: AI has helped crack the No. 1 problem in math. What now?
+链接: https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/
+正文: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alpöge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math. “It is an amazing moment in the history of mathematics,” Gowers said. And yet after a summer of shock and awe, he admitted to feeling a little numb: “It’s a surprise, but it’s a surprise of a kind that I’ve got used to.” The question now, Gowers said, is what’s next. Anthropic and OpenAI have been chasing down harder and harder math problems in an apparent attempt to win kudos for their respective models. “Because the Riemann hypothesis was regarded as the No. 1 problem, that line of progression has maybe reached its end,” he said. “It’s not clear what’s going to happen now.” Gowers is not the only person wondering. The internet is awash with wild-eyed speculation. In one current argument, this year’s rapid drumbeat of superhuman breakthroughs in math is a sure sign that AGI has arrived, and we are on the cusp of some very real, possibly painful upsets to everyday life. Just days after Alpöge announced his solution to the Riemann hypothesis, rumors emerged that the top AI companies may be sitting on new math results that could break encryption, the crucial mechanism underpinning internet security. If that’s true (and, please note, that’s a big “if)”, then everything from web browsing to banking to Pete Hegseth’s private Signal chats could be derailed overnight. Read my colleague Amit’s explainer to get up to speed on everything you need to know. On a brighter note, many are betting that AI will now come for biology as well. The hope is that the
 
 [来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-11-30 16:40]
 标题: Here’s what you need to know about AI’s potential threat to encryption
@@ -21,6 +26,10 @@
 链接: https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/
 正文: “Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural networks—or if they will remain forever obscure to us.&nbsp; — Mary Beth Griggs, science editor, MIT Technology Review Figuring out what a trained neural network has learned about a physical system is a mighty problem, and solving it would be a major step forward. But even if we do manage to extract fundamental physical laws from neural networks, that knowledge still might not advance our scientific understanding. What happens if the methods and solutions that neural networks learn don’t make any sense to us? Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously. “In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore,” says Mario Krenn, who studies the use of AI in physics at the University of Tübingen. “And the whole goal of physics is to understand everything from first principles. So it’s absolutely unacceptable.”&nbsp; Krenn is no fatalist about this scenario, which he calls the “dystopia of future science.” We’ll be okay, he says, as long as we develop tools that can help us break down those mind-boggling solutions into manageable chunks – tools that may very well be AI-based themselves. In principle, that might not be different from how humans teach each other. A student who has never taken an algebra class has almost no hope of understanding the solution to a linear equation the first time they see one, but with the help of a skilled math teacher, they can find their way to solving for x in no time. But the teacher and stud
 
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-11-30 22:15]
+标题: State of Open Source on Hugging Face: Fall 2026
+链接: https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
+
 [来源: HuggingFace] [分类: 人工智能] [时间: 2026-11-30 16:17]
 标题: Introducing Olmicro: Small, efficient hybrid models built in the open
 链接: https://huggingface.co/blog/allenai/olmicro
@@ -37,10 +46,35 @@
 标题: Edge AI in wonderland
 链接: https://huggingface.co/blog/Arm/edge-ai-in-wonderland
 
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 03:11]
+标题: 字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法
+链接: https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot
+正文: 字节上线全模态音频模型 Seed Audio 1.5，作者实测后称其为音频领域的 Seedance。该模型支持视频、音频、图片、文字多模态输入，可一次生成最长 6 分钟的对白、音效、配乐一体的完整音频，并支持原生分轨。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 02:40]
+标题: 阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构
+链接: https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4
+正文: 阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。 🔗 阅读原文 via AIHOT · https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 01:25]
+标题: Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体
+链接: https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo
+正文: Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。 🔗 阅读原文 via AIHOT · https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 22:45]
+标题: 继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限
+链接: https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2
+正文: 在 Dario Amodei 提出前沿 AI 发展节奏立法方案数小时后，OpenAI 的 Sam Altman 与 Greg Brockman 发布基调相近的博客，提议针对超级智能设置动态智能上限，并要求企业按能力阈值证明安全保障。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2
+
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 17:30]
 标题: GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档
 链接: https://aihot.news/items/a2cu897elot1wbp3w267u0hgz
 正文: GitHub Copilot code review 用多个独立互补的审查智能体重建了 Lite 和 Balanced 档位，并推出面向高风险 pull request 的 Max 档。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a2cu897elot1wbp3w267u0hgz
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 17:00]
+标题: Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程
+链接: https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp
+正文: Google 博客专访 Google Antigravity 负责人 Varun Mohan，介绍团队近期在 Antigravity 中推出 Gemini 4 Neon、Hydrogen、Carbon 及 Orchestrator、/swarm、Remote Agents 等智能体功能。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 16:17]
 标题: Philipp Schmid 解析 Agent Swarm 的四个核心组件与 /swarm 实践用法
@@ -52,50 +86,20 @@
 链接: https://aihot.news/items/t3z2660xynyi9i8muqb28juns
 正文: Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clipstral），参数量 1.24B，将图像、视频和多语言文本统一嵌入共享向量空间，在 4B 参数以内的开放模型中取得最强的图像与视频检索表现。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t3z2660xynyi9i8muqb28juns
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 08:00]
-标题: Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸
-链接: https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd
-正文: Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文，65,536 token 时上下文内存约 1.55 GiB，远低于同等全注意力模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 00:00]
-标题: Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动
-链接: https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i
-正文: Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。 🔗 阅读原文 via AIHOT · https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 00:00]
-标题: Recraft 插件接入 ChatGPT 实测：SVG 文件、样式与编辑用法指南
-链接: https://aihot.news/items/ux2sidx0opsjrf2ww3hzr4xsj
-正文: Recraft 发布在 ChatGPT 中使用 Recraft 插件的教程，作者于 2026 年 11 月 30 日在免费 ChatGPT 账号上完成安装并运行六条请求。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ux2sidx0opsjrf2ww3hzr4xsj
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-01 02:56]
+标题: China restricts exports of humanoid robots — and underlying tech
+链接: https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html
+正文: The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.
 
 [来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-11-30 13:39]
 标题: Bill Ackman sees a ‘bull run’ to end 2026
 链接: https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html
 正文: Here's why Pershing Square's Bill Ackman sees a strong finish to end the year
 
-[来源: McKinsey] [分类: 科技前沿] [时间: 2026-11-30 00:00]
-标题: The pharma operations reset: Choosing what matters
-链接: https://www.mckinsey.com/industries/life-sciences/our-insights/the-pharma-operations-reset-choosing-what-matters
-正文: Faster launches, regionalized networks, and AI are expanding pharma’s operational agenda. Portfolio economics can help leaders concentrate capital, talent, and attention.
-
-[来源: McKinsey] [分类: 科技前沿] [时间: 2026-11-30 00:00]
-标题: How M Group built a platform-led operating model to deliver better and faster outcomes for its clients
-链接: https://www.mckinsey.com/capabilities/operations/how-we-help-clients/how-m-group-built-a-platform-led-operating-model-to-deliver-better-and-faster-outcomes-for-its-clients
-正文: Working with McKinsey, UK infrastructure services company M Group redesigned its operating model to improve productivity, service quality, and scalability. By standardizing operational support while preserving local flexibility, the company is delivering better outcomes for clients and creating a foundation for automation and AI.
-
-[来源: McKinsey] [分类: 科技前沿] [时间: 2026-11-30 00:00]
-标题: State of Fashion 2027: Designing the next wave of growth
-链接: https://www.mckinsey.com/industries/retail/our-insights/state-of-fashion
-正文: In a low-growth 2027, there are still emerging demand pockets, from hot spot US cities to Gen Z's small splurges, while AI makes it cheaper than ever for new brands to compete.
-
-[来源: McKinsey] [分类: 科技前沿] [时间: 2026-11-30 00:00]
-标题: How cash optimization can make AI pay for itself
-链接: https://www.mckinsey.com/industries/industrials/our-insights/how-cash-optimization-can-make-ai-pay-for-itself
-正文: Manufacturers don’t have to choose between protecting the balance sheet and investing in AI. The technology itself can help free up cash—and fund the next wave of AI and automation.
-
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-11-30 17:52]
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-01 08:10]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-11-30 17:52]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-01 08:10]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
