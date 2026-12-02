@@ -1,105 +1,123 @@
-# ForwardPulse 原始情报收割 — 2026-12-01 08:10:36
-# 共计 22 条来自 6 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-02 06:22:03
+# 共计 25 条来自 6 个信息源
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-11-30 18:19]
-标题: AI has helped crack the No. 1 problem in math. What now?
-链接: https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/
-正文: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alpöge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math. “It is an amazing moment in the history of mathematics,” Gowers said. And yet after a summer of shock and awe, he admitted to feeling a little numb: “It’s a surprise, but it’s a surprise of a kind that I’ve got used to.” The question now, Gowers said, is what’s next. Anthropic and OpenAI have been chasing down harder and harder math problems in an apparent attempt to win kudos for their respective models. “Because the Riemann hypothesis was regarded as the No. 1 problem, that line of progression has maybe reached its end,” he said. “It’s not clear what’s going to happen now.” Gowers is not the only person wondering. The internet is awash with wild-eyed speculation. In one current argument, this year’s rapid drumbeat of superhuman breakthroughs in math is a sure sign that AGI has arrived, and we are on the cusp of some very real, possibly painful upsets to everyday life. Just days after Alpöge announced his solution to the Riemann hypothesis, rumors emerged that the top AI companies may be sitting on new math results that could break encryption, the crucial mechanism underpinning internet security. If that’s true (and, please note, that’s a big “if)”, then everything from web browsing to banking to Pete Hegseth’s private Signal chats could be derailed overnight. Read my colleague Amit’s explainer to get up to speed on everything you need to know. On a brighter note, many are betting that AI will now come for biology as well. The hope is that the
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-01 15:00]
+标题: Building the next cognitive network
+链接: https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/
+正文: For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate. “The inputs are probabilistic, the outcomes are probabilistic because these are optimization problems,” says Vijoy Pandey, senior vice president and general manager at Outshift, Cisco’s incubation engine. “There&#8217;s never a binary answer with 100% certainty. Whether it&#8217;s drug discovery, logistics planning, financial modelling… there&#8217;s a massive state space and you&#8217;re doing a search for an optimal answer within some constraints, such as time, cost, and deliverability.” To better suit the infinite variables, constant adaptation, and massive data loads of these probabilistic workloads, quantum and physics-based computing—including oscillator and thermodynamic systems—are emerging as a means of overcoming many of the shortcomings of modern silicon. Some of these workloads will remain on classical silicon; others will not. For decades, the network’s main function was to simply move bits from point A to point B as quickly, affordably, and reliably as possible. But as workloads and compute become probabilistic, the network too must evolve. In part, this means adding layers to current architectures to transform passive networks into active cognitive ecosystems, ones that can enable distributed systems of agentic AI to not only connect with each other but also think together, says Pandey. It also means fundamentally reimagining networks to do things like support quantum entanglement or create links that fluctuate in sync to connect oscillator and thermodynamic systems at the hardware layer. The silent failures in mult
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-11-30 16:40]
-标题: Here’s what you need to know about AI’s potential threat to encryption
-链接: https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/
-正文: MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have huge implications for encryption, data security, and geopolitics. The report sent the computer science world into a frenzy of speculation over the weekend, drawing comment from Elon Musk and warnings that financial data could be at risk. Others have urged caution in the absence of any evidence. What happened? Last week, the influential computer scientist and blogger Scott Aaronson posted that he was “virtually certain” the frontier AI labs Anthropic and OpenAI had one or more “bombshells” that could be relevant to cryptanalysis, the study of breaking codes. He said his analysis was based on multiple reliable sources. The story soon picked up steam, amplified by Elon Musk and others, and coalesced into a rumor that AI had made a breakthrough in the challenge of breaking numbers down into their smallest prime factors. For instance, the prime factors of 15 are 3 and 5.&nbsp; This is easy to do with small numbers, but it grows rapidly more difficult as the number gets bigger: With current technology and the best algorithm available, factoring the 617-digit numbers used in standard RSA keys would take longer than the age of the universe. That could be about to change. Why does this matter? The difficulty of factoring large numbers is the key to RSA encryption, which underpins the security of many online systems. In simple terms, it works like this: Every RSA key starts with two large secret prime numbers, which are multiplied together to create a public key. That public key can be used to lock messages, but only someone who knows the original prime numbers can unlock those messages or create valid digital signatures. Mu
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-01 13:10]
+标题: The Download: AI’s impacts on cryptography and medicine
+链接: https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/
+正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum attacks. The discovery concerns lattice cryptography, which hides secrets inside high-dimensional grids. It has attracted growing interest as a way to protect data against future quantum computers. The news will come as something of a relief to those fearing an immediate risk to systems underpinning communication, healthcare, and global finance. The findings do, however, raise questions about the long-term security of some post-quantum cryptography. Find out what the breakthrough means for the future of encryption. —Amit Katwala Anthropic’s breakthrough concerns lattice-based cryptography, but it’s not the only potential threat AI poses to encryption. For a closer look, read the latest instalment of MIT Technology Review Explains, our series untangling the complex, messy world of technology to help you understand what’s coming next. You can check out the full series here. AI has helped crack the No. 1 problem in math. What now? After AI helped crack the Riemann hypothesis, perhaps the most famous unsolved problem in math, the big question is what comes next. Some believe the rapid drumbeat of mathematical breakthroughs is a sign that AGI has arrived. But, on a brighter note, many are betting that AI will now come for biology. The hope is that the technology could soon help smash through long-standing roadblocks in medicine. The trouble is that medicine is nothing like math. Here’s why cracking the biggest problems in math doesn&#8217;t mean AI is about to cure disease. —Will Douglas Heaven This story is from The Algorithm, our weekly AI newsletter. Sign up to receive it in your inbox every Mon
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-11-30 13:10]
-标题: The Download: AI’s prediction revolution and Starlink’s Iran controversy
-链接: https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/
-正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter Grace Huckins explores whether we will ever gain new insights from neural networks—or whether they will remain forever obscure to us. Even if we do manage to extract fundamental physical laws from neural networks, that knowledge still might not advance our scientific understanding. What happens if the methods and solutions that neural networks learn don’t make any sense to us?&nbsp;&nbsp; Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously. “In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore,” says Mario Krenn, who studies the use of AI in physics at the University of Tübingen.Read the full excerpt ahead of the book’s publication on Thursday. The must-reads I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology. 1 Iran reportedly used Starlink to help attack US forcesElon Musk was allegedly furious when he found out earlier this year. (WP $)+ SpaceX called the report &#8220;patently false.&#8221; (CNBC)+ Democrats want Musk to testify about the claims. (The Times $)+ Starlink repair shops keep Ukraine connected. (MIT Technology Review) 2 OpenAI has counter-sued Apple over alleged theft of trade secretsIt says an ex-employee took its device plans back to Apple. (BBC)+ And that Apple pressured suppliers to shun its devices. (Bloomberg $)+ OpenAI is also fighting Indian copyright claims over AI training. (Reuters $) 3 Scientists may have discovered a mysterious lost human speciesThey unearthed teeth that don&#8217;t match any known human. (404 Media)+ N
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-01 13:00]
+标题: Securing the enterprise with AI detection and response
+链接: https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/
+正文: A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information. DOWNLOAD THE REPORT In the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers. A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain. The shift is already taking place. In McKinsey’s August 2026 survey, 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025.“These agents are now computer-using agents,” says Oliver Friedrichs, general manager of AI detection and response at CrowdStrike. “They can access many of the same things and perform many of the same actions that we can as end users on Windows, Mac, and Linux operating systems.” Key findings from the report include: AI agents introduce a fundamentally different risk model because they can access data, invoke tools, and act through identities that already have access to sensitive systems, turning a single user request into a series of events that impact security and increase risk. Governance, posture management, access controls, AI firewalls, and data loss prevention set essential boundaries for what agents should be allowed to do, but enterprises must also detect, investigate, and respond to what agents actually do at runtime across endpoints, SaaS applications, and cloud platforms. AI detection and response (
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-11-30 13:00]
-标题: Greater Zurich: A frontier lab for physical AI
-链接: https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/
-正文: Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without breaking it is the real challenge of physical AI. That is where Greater Zurich comes in. Many regions do robotics research, but few close the loop. In Greater Zurich, an idea can travel from a university whiteboard into simulation, on to a precision workshop, and out to a factory or an Alpine slope, with experts nearby for every step. That loop spans more than just Switzerland&#8217;s biggest city. The Greater Zurich Area stretches from Schaffhausen on the German border to Ticino south of the Alps, across ten administrative divisions, or cantons (Aargau, Glarus, Graubünden, Schaffhausen, Schwyz, Solothurn, Ticino, Uri, Zug, and Zurich). The density is remarkable. This area is home to 68 of Switzerland&#8217;s 109 core robotics companies, 57 of them in the canton of Zurich alone, according to Raiffeisen Economic Research. Even Hollywood comes to Greater Zurich. Disney taught its robotic Olaf character to walk like its animated self for Disneyland Paris using Newton, a physics engine co-developed by Disney Research, NVIDIA, and Google DeepMind—all three groups have research teams in Greater Zurich. Learn: Teaching machines in the lab Follow a robot through Greater Zurich, and its journey begins in a lab. For example, at the University of Zurich, Davide Scaramuzza&#8217;s Robotics and Perception Group built Swift, an AI drone that beat world-champion human pilots. Next door, at ETH Zurich, the four-legged robot ANYmal taught itself to hike up a mountain. And consider ZHAW&#8217;s HERCULES (Humanoid Robots for Cleaning and Sterilization of Medical Equipment) project. It trains humanoids for work in hospital sterilization units, with machine lear
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-01 12:00]
+标题: Raising the stakes for enterprise networks with AI modernization
+链接: https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/
+正文: Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As AI inference shifts from hyperscale training clouds—the huge centralized data centers where raw AI models ingest vast datasets and learn—to real-time, latency-sensitive applications, the need for on-premises or near-premises infrastructure grows. As a result, the gap between enterprise networks that are ready to support AI and those that are not is widening. As few as half of enterprises believe their current networks can handle AI’s bandwidth and latency demands, according to a recent study. DOWNLOAD THE REPORT This report explores how treating network modernization as an on-going strategy rather than a one-off project can help organizations adapt in the face of disruption and uncertainty. Key findings from the report include: AI may force companies to shift from a cloud-first approach to routing workloads. Training AI requires server-to-server data center architectures, while inference calls for low-latency connectivity close to users. Enterprises may need to fundamentally reconsider their network architecture to meet these requirements. AI inference is pushing infrastructure back on premises. Inference typically requires real-time processing and is sensitive to latency, making hosting such capabilities on distant hyperscale clouds neither economical nor practical. Inconsistent latency can lead to AI model failures, driving up queue wait times, saturating GPUs loads, and causing bottlenecks in data flows. Large enterprises may need on-premises or near-premises inference, which reverses years of cloud-first consolidation and forces new approaches to data center architecture, connectivity, and physical infrastructure. AI workloads a
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-11-30 10:00]
-标题: AI learns from us. How can we learn from AI?
-链接: https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/
-正文: “Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores whether we will ever manage to gain new insights from neural networks—or if they will remain forever obscure to us.&nbsp; — Mary Beth Griggs, science editor, MIT Technology Review Figuring out what a trained neural network has learned about a physical system is a mighty problem, and solving it would be a major step forward. But even if we do manage to extract fundamental physical laws from neural networks, that knowledge still might not advance our scientific understanding. What happens if the methods and solutions that neural networks learn don’t make any sense to us? Even experts who are doggedly optimistic about the potential for neural networks to advance human understanding take this possibility seriously. “In the probably near future, there will be computer solutions in physics which physicists cannot understand anymore,” says Mario Krenn, who studies the use of AI in physics at the University of Tübingen. “And the whole goal of physics is to understand everything from first principles. So it’s absolutely unacceptable.”&nbsp; Krenn is no fatalist about this scenario, which he calls the “dystopia of future science.” We’ll be okay, he says, as long as we develop tools that can help us break down those mind-boggling solutions into manageable chunks – tools that may very well be AI-based themselves. In principle, that might not be different from how humans teach each other. A student who has never taken an algebra class has almost no hope of understanding the solution to a linear equation the first time they see one, but with the help of a skilled math teacher, they can find their way to solving for x in no time. But the teacher and stud
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-01 10:25]
+标题: Anthropic’s bombshell cryptography breakthrough is kind of fine, actually
+链接: https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/
+正文: Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&nbsp; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who were concerned about a more immediate risk to the systems underpinning communication, health care, and the global financial industry.&nbsp; The lab’s breakthrough is in lattice cryptography, which hides secrets inside high-dimensional grids that are easy to navigate if you have a secret key but very hard if you don’t. It has attracted renewed interest in recent years as part of a move toward cryptography that will be able to withstand attacks from future quantum computers.&nbsp; This has been driven by the concern that these theoretical computers will be able to solve math problems like factoring much more quickly than classical computers are able to do,. That would render useless widely used cryptography systems like RSA, which rely on the difficulty of factoring large numbers. It was rumored that one of the AI labs had found a way to do this without a quantum computer. Ironically, though, Anthropic’s breakthrough actually applies to the technology that’s being brought in to replace RSA. In a statement, Anthropic said it had discovered an algorithm that could solve some of the math problems underpinning two “post-quantum” standards (called ML-KEM and ML-DSA) faster than previously known methods, but only for very large key sizes. (The key is the secret string of numbers that acts as directions through the lattice.) “The results do not have practical, real-world consequences for today’s security systems,” the company said. “We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available,” the company said. “These results do, however, lower our long-term confidence in structur
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-11-30 22:15]
-标题: State of Open Source on Hugging Face: Fall 2026
-链接: https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-01 15:56]
+标题: Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments
+链接: https://huggingface.co/blog/allenai/dr-tulu2
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-11-30 16:17]
-标题: Introducing Olmicro: Small, efficient hybrid models built in the open
-链接: https://huggingface.co/blog/allenai/olmicro
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-01 15:50]
+标题: Harness Engineering Through Configuration: What VAKRA Taught CUGA
+链接: https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-11-30 15:10]
-标题: Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion
-链接: https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-02 00:02]
+标题: Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文
+链接: https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p
+正文: Latent Space 的 AINews 期刊汇总 12 月 1 日动态。 🔗 阅读原文 via AIHOT · https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-11-30 13:56]
-标题: AutoFA: Towards Targeted AI Improvement
-链接: https://huggingface.co/blog/nvidia/autofa
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-02 00:00]
+标题: OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本
+链接: https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju
+正文: OpenRouter 在 9K、66K、330K tokens 三档目录上用 40 个问题实测 RAG 与 CAG。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rv7lgjzaibjjivjb70xxjmgju
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-11-30 11:16]
-标题: Edge AI in wonderland
-链接: https://huggingface.co/blog/Arm/edge-ai-in-wonderland
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-02 00:00]
+标题: OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%
+链接: https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk
+正文: OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 03:11]
-标题: 字节上线全模态音频模型 Seed Audio 1.5，作者实测视频翻译、配音与音频分离三大玩法
-链接: https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot
-正文: 字节上线全模态音频模型 Seed Audio 1.5，作者实测后称其为音频领域的 Seedance。该模型支持视频、音频、图片、文字多模态输入，可一次生成最长 6 分钟的对白、音效、配乐一体的完整音频，并支持原生分轨。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dxauelcxf3pj0ww7nrulzh4ot
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 21:40]
+标题: Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型
+链接: https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp
+正文: Artificial Analysis 评测 Amazon Ergo，其在 Intelligence Index v5.0.2 得 38 分，领先美国开放权重模型 Inkling 2 Small（31）和 Muse Spark Open（25），与专有模型 GPT-6.1 Terra（medium）持平。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mqbic4to3t36cs9yolhl86lsp
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 02:40]
-标题: 阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构
-链接: https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4
-正文: 阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。 🔗 阅读原文 via AIHOT · https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 21:21]
+标题: 破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据
+链接: https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6
+正文: 破产的 Character.AI 正拍卖约 2100 万美国账户数据，包括对话、IP 地址、位置元数据和内部风险评分，目前唯一已披露买家为出价 1000 万美元的匿名 Smirks and Pangs Acquisition LLC。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a8e8erzrbsjxk6kj5yqzccuk6
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 01:25]
-标题: Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体
-链接: https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo
-正文: Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。 🔗 阅读原文 via AIHOT · https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 20:34]
+标题: The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%
+链接: https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq
+正文: 据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。 🔗 阅读原文 via AIHOT · https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 22:45]
-标题: 继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限
-链接: https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2
-正文: 在 Dario Amodei 提出前沿 AI 发展节奏立法方案数小时后，OpenAI 的 Sam Altman 与 Greg Brockman 发布基调相近的博客，提议针对超级智能设置动态智能上限，并要求企业按能力阈值证明安全保障。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 17:01]
+标题: Google DeepMind 开源 CellGemma 细胞响应预测模型
+链接: https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2
+正文: Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 17:30]
-标题: GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档
-链接: https://aihot.news/items/a2cu897elot1wbp3w267u0hgz
-正文: GitHub Copilot code review 用多个独立互补的审查智能体重建了 Lite 和 Balanced 档位，并推出面向高风险 pull request 的 Max 档。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a2cu897elot1wbp3w267u0hgz
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 16:58]
+标题: Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能
+链接: https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x
+正文: Google DeepMind 在其智能体科学工作台 Antigravity 中推出 Scientific Literature 插件的两项新定制功能，可直接从 Customizations Marketplace 安装。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 17:00]
-标题: Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程
-链接: https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp
-正文: Google 博客专访 Google Antigravity 负责人 Varun Mohan，介绍团队近期在 Antigravity 中推出 Gemini 4 Neon、Hydrogen、Carbon 及 Orchestrator、/swarm、Remote Agents 等智能体功能。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 16:30]
+标题: OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案
+链接: https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh
+正文: OpenAI 宣布扩大与 AWS 的合作，将 Cyber 模型接入 Amazon Bedrock，面向企业网络安全防御与 AI 落地。符合条件的 AWS 客户可通过 Daybreak Red 使用 GPT‑6 Cyber，通过 Daybreak Blue 使用 GPT‑6 Sol 和 GPT‑6 Luna 测试防御，GPT‑6.2 Cyber 即将上线 Bedrock。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dgbsz4t9tt6668g8lrvwonamh
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 16:17]
-标题: Philipp Schmid 解析 Agent Swarm 的四个核心组件与 /swarm 实践用法
-链接: https://aihot.news/items/ig40do47hlh31oipt4ok5z5ei
-正文: Philipp Schmid 长文解析 agent swarm 与传统 sub-agent 的区别：多个智能体并行围绕一个目标协作，而非单个编排器分发固定子任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ig40do47hlh31oipt4ok5z5ei
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 16:17]
+标题: Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务
+链接: https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y
+正文: Anthropic 开发者关系员工 Ado Kukic 发布 Advent of Claude 2026 Day 1 内容，演示 Claude Code 的动态工作流。说一句 use a workflow，Claude 会编写一个脚本来运行整组子智能体，循环和结果都在代码中，上下文只会看到最终答案。 🔗 阅读原文 via AIHOT · https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-11-30 12:00]
-标题: Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）
-链接: https://aihot.news/items/t3z2660xynyi9i8muqb28juns
-正文: Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clipstral），参数量 1.24B，将图像、视频和多语言文本统一嵌入共享向量空间，在 4B 参数以内的开放模型中取得最强的图像与视频检索表现。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t3z2660xynyi9i8muqb28juns
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 13:29]
+标题: OpenAI 200 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑
+链接: https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp
+正文: 据《金融时报》报道，OpenAI 已将本轮融资目标从 300 亿美元下调至最多 200 亿美元，估值从至少 1.4 万亿美元降至 1.25 万亿美元，并延长了投资者的决定期限。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp
 
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-01 02:56]
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 12:22]
+标题: DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码
+链接: https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz
+正文: 深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-01 08:00]
+标题: Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything
+链接: https://aihot.news/items/iecwhia75qmpmniw0x32d4rst
+正文: Ai2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。 🔗 阅读原文 via AIHOT · https://aihot.news/items/iecwhia75qmpmniw0x32d4rst
+
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-02 01:10]
+标题: Warren Buffett, the billionaire sage of investing, dies at age 96
+链接: https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html
+正文: An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.
+
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-01 17:09]
+标题: Gen Z is more likely to bet on sports than invest, poll finds
+链接: https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html
+正文: A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.
+
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-02 06:18]
 标题: China restricts exports of humanoid robots — and underlying tech
 链接: https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html
 正文: The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.
 
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-11-30 13:39]
-标题: Bill Ackman sees a ‘bull run’ to end 2026
-链接: https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html
-正文: Here's why Pershing Square's Bill Ackman sees a strong finish to end the year
-
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-01 08:10]
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-02 06:22]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-01 08:10]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-02 06:22]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
