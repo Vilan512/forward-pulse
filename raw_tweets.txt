@@ -1,101 +1,153 @@
-# ForwardPulse 原始情报收割 — 2026-12-03 08:31:02
-# 共计 21 条来自 7 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-04 06:55:53
+# 共计 31 条来自 6 个信息源
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-02 17:01]
-标题: How renewables can work together for cheaper power
-链接: https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/
-正文: A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are on different daily and seasonal cycles, so pairing them can help build a cheap and reliable grid, according to a new analysis from Ember, an energy think tank. We still can’t rely on solar, wind, and batteries to meet 100% of our power needs, because the economics get pretty tricky at the edge. But more and more, the case for renewable power is an economic one.&nbsp; Maybe you’ve heard that wind and solar power are super cheap these days. That’s true, but it doesn’t mean we could build a cheap grid that relies entirely on those power sources right now. Often, when people mention how cheap wind and solar have gotten, they’re referring to a metric called the levelized cost of energy (LCOE). This figure essentially takes the cost of building and running a power plant and divides it by the total amount of energy that power plant will generate over its lifetime.&nbsp; LCOE is where renewables tend to win handily today. In the US, utility-scale solar ranges from $40 to $90 per megawatt-hour, and onshore wind ranges from $37 to $99. That’s cheaper than most combined-cycle natural-gas plants, which have an LCOE that ranges from $51 to $129, and much cheaper than less efficient peaker gas plants, which run from $144 to $276.&nbsp; What LCOE doesn’t tell you is what it would actually cost to reliably meet power demand with a particular source. In the case of intermittent renewables, you’ve got to consider the additional cost of things like building batteries and backup for times when the weather isn’t matching up with people’s demand for running heaters and hair dryers.&nbsp; So the big question is: Can a combination o
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-03 14:00]
+标题: Rethinking governance for AI at scale
+链接: https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/
+正文: The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint stage. DOWNLOAD THE REPORT This is an apt metaphor for how companies need to be thinking about AI governance right now: The most effective solutions must be built in as structural bedrock rather than bolted on as scaffolding. They should permeate every workflow by default, including how AI is built, bought, managed, and monitored. Greg Ulrich, chief AI and data officer at Mastercard, believes this level of embedded supervision is a prerequisite for responsible AI at scale. “The top AI governance programs are able to balance structural thinking with an ability to communicate and negotiate in ways that resonate with stakeholders,” he says. To dig into how organizations are accomplishing this (or falling short), MIT Technology Review Insights polled 250 enterprise leaders across seven industries about their AI governance preparedness. They were asked how confident they are in their own practices, what they require from their AI vendors, and how much of their AI gets formally reviewed before going live. The findings show that while embedded AI governance remains far from universal, some sectors have made more headway than others. Download the report This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-02 13:10]
-标题: The Download: Nvidia’s chip smuggling admission and the noise hurting animals
-链接: https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/
-正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia&#8217;s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that smuggling had occurred. Huang&#8217;s admission comes as Nvidia seeks to reassure lawmakers that it can keep its chips out of China&#8217;s hands. Last month, MIT Technology Review revealed that the company had privately confirmed it could track its chips to fight smuggling, despite questions across the industry about whether that was feasible. The issue could threaten the future of open-source AI. As we recently reported, evidence that Nvidia chips have reached China, alongside a new Commerce Department rule, is putting pressure on ambitions to keep AI development open.The allegations also highlight the broader geopolitical stakes. Nvidia relies almost entirely on Taiwan&#8217;s TSMC to manufacture its most advanced chips, making the island critical to the global AI supply chain. But MIT Technology Review found that the so-called “silicon shield” protecting Taiwan from invasion could be weakening. The possibility that those same chips are finding their way into China illegally adds another source of uncertainty to an already volatile AI industry. MIT Technology Review Narrated: The noise we make is hurting animals. Can we learn to shut up? As human society has expanded, animals have started struggling to hear one another. For many birds, the noise has grown so loud that they’ve begun to sing with faster trills. Now, their mating calls aren’t as effective.&nbsp; The growing hubbub can also increase bird-on-bird conflict, and entire species that can’t handle urban clamor simply leave town for good. But technological solutions to the harmful noises have emerged—and they could help humans, too. This is our late
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-03 14:00]
+标题: Building for two complementary modes of AI work
+链接: https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/
+正文: To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails. The way that ask is handled is informed by a deliberate workflow design choice: Should the chatbot walk the customer through changing their settings, or execute the change itself? Ahmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should be less of a hard boundary and strike more of a balance between two complementary modes of AI work, which he calls teammates and operators. Bashir summarizes the difference between the two: “An AI teammate answers your questions and analyzes; it’s assistive and conversational. An AI operator takes actions, and it’s focused on driving outcomes.” Improving service via AI means building for both modes. Companies must be strategic in how they delegate tasks, establish oversight guardrails, and embed course-correction mechanisms for when things go off track. As AI-powered self-service takes off for both customer service and internal operations, organizations must be intentional about the data-access policies and architectures they’re putting in place. The limits of human-in-the-loop thinking According to Bashir, DevRev thinks about autonomy on a four-level scale (a hierarchy that resembles Gartner’s AI Agent Autonomy Levels): L1: Information retrieval. Answers high-volume, low-judgment questions (e.g., employee inquiries about vacation policies). L2: Bounded execution. Uses individual or account context to perform defined actions (e.g., resetting passwords after permission checks). L3: Policy interpretation. Weighs evidence, approvals, and excepti
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-02 10:00]
-标题: Roundtables: What’s Working, What’s Changing, What’s Next in 2027
-链接: https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/
-正文: Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look ahead. Going live at 17:30 GMT / 12:30pm EST / 9:30am PST Register Now Related Story: 10 Breakthrough Technologies of 2026 Speakers: Niall FirthExecutive Editor, Newsroom Casey CrownhartClimate Reporter Grace HuckinsAI Reporter
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-03 13:10]
+标题: The Download: A renewables power couple and encryption alarm bells
+链接: https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/
+正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power.The sun doesn’t always shine and the wind doesn’t always blow, so neither resource produces electricity all the time. But wind and solar operate on different daily and seasonal cycles, so pairing them can help build a cheap and reliable grid, according to a new analysis. The trick is meeting demand during extended periods of low wind and solar output, such as a weeklong stretch of cloudy, still days. Here’s what it will take to make the partnership between wind and solar work. This story is from The Spark, our weekly climate tech newsletter. Sign up to receive it in your inbox every Wednesday. The must-reads I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology. 1 Big Tech and the NSA are urging an immediate encryption upgradeThe NSA said AI labs have privately flagged new weaknesses. (WSJ $)+ Eight firms co-signed a warning, including Apple and Google. (NBC News)+ Emails, web traffic, and crypto wallets could all be exposed. (Axios)+ But officials say there&#8217;s no &#8220;immediate and widespread threat.&#8221; (BBC)+ Anthropic&#8217;s recent breakthrough was less alarming than expected. (MIT Technology Review) 2 Nvidia&#8217;s lawyer says the alleged spy asked Jensen Huang for a jobHis testimony also contradicted Huang&#8217;s in several places. (BBC)+ A lawmaker says the scandal reaches deep into Trump&#8217;s administration. (Axios)+ And the DOJ says Nvidia isn&#8217;t the target of any probe. (Bloomberg $)+ Silicon Valley’s spying problem goes beyond the company. (NYT $) 3 The White House has signale
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-03 05:01]
-标题: VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs
-链接: https://huggingface.co/blog/qvac/visionpsy2-blog
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-04 00:00]
+标题: Welcome Qwen 4: Cutting-edge intelligence on-device
+链接: https://huggingface.co/blog/qwen4
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-02 15:59]
-标题: Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning
-链接: https://huggingface.co/blog/allenai/molmoweb2
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-03 15:55]
+标题: Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
+链接: https://huggingface.co/blog/allenai/molmo3
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-02 15:06]
-标题: EVA-Bench Goes Multilingual: What English Scores Don't Tell You
-链接: https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 03:37]
+标题: 腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver
+链接: https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12
+正文: 腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。 🔗 阅读原文 via AIHOT · https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 06:03]
-标题: NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实
-链接: https://aihot.news/items/ad61oe340jk6j3nh81x1591d0
-正文: Latent Space 日报报道 NSA 要求美国国家安全系统的所有者和供应商立即加速迁移到后量子（PQ）密码，理由是前沿 AI 实验室私下披露的当今密码学发现；Cloudflare CEO Matthew Prince 称该警告与 Anthropic CIRG 格密码论文无关。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ad61oe340jk6j3nh81x1591d0
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 03:13]
+标题: Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型
+链接: https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz
+正文: Qwen 官方转发 Artificial Analysis 对 Qwen4-35B-A3B 的评测，称其为 150B 参数以下最智能的模型。该模型是 Qwen4 家族首个小尺寸开放权重 MoE 模型，Apache 2.0 协议，35B 总参数、3B 激活，含 20B n-gram embedding 和 2B MTP，总计 57B。Intelligence Index 得分 25，领先同尺寸的 Inkling 2 Mini（20）5 分；每任务成本 $0.55，约为 Qwen3.8 27B（$3.53）的 1/6；上下文窗口 1M tokens，定价 $0.06/$0.36 per 1M input/output tokens，缓存命中 $0.003。 🔗 阅读原文 via AIHOT · https://aihot.news/items/nd9c2jktrnbqzcybrwsp9wqhz
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-02 20:49]
-标题: Gemini 任务代办功能免费扩展至 184 个国家和地区
-链接: https://aihot.news/items/rwk3pz40azp5tgk42sevckodh
-正文: Google Labs VP Josh Woodward 宣布 Gemini 的任务代办能力新增覆盖 184 个国家和地区并免费开放，过去 15 天从 6 个国家/地区扩展到 184 个。他表示多数人仍把 AI 当问答机器，建议把任务交给 Gemini 在后台充当个人助理以省时省钱。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rwk3pz40azp5tgk42sevckodh
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 02:53]
+标题: Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s
+链接: https://aihot.news/items/kpfau9nz82dhl4016wab9t01u
+正文: 千问官方转发 SGLang 的支持公告，确认 Qwen4-35B-A3B 继承 Qwen3.8-Flash-Next 的 QSA + HC + PLE 架构，可本地运行。SGLang 在 cc=1 下实测解码速度为 RTX 5090 512.1 tok/s、RTX PRO 6000 435.7 tok/s、DGX Spark 104.1 tok/s；另通过 Paged Experts 让 16 GB NVIDIA GPU 也能运行，16 GB Blackwell 上达 102 tok/s，建议搭配 64 GB 主机内存。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kpfau9nz82dhl4016wab9t01u
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-02 19:18]
-标题: Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击
-链接: https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613
-正文: Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker 🔗 阅读原文 via AIHOT · https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 02:09]
+标题: Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行
+链接: https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu
+正文: Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 的对比。GGUF 与指南链接见原文。 🔗 阅读原文 via AIHOT · https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-02 19:12]
-标题: CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险
-链接: https://aihot.news/items/qic7e801g4tes4ut069vhgixi
-正文: CMU 团队开发 Safety Nudges 浏览器扩展，由另一个模型供应商的 LLM 审查 ChatGPT 和 Claude 对话，按 14 类问题（如过度自信、幻觉、谄媚、拟人化语言）给出可解释的安全提示。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qic7e801g4tes4ut069vhgixi
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 00:35]
+标题: Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫
+链接: https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh
+正文: Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-02 17:57]
-标题: Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为
-链接: https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq
-正文: Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 00:00]
+标题: 千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文
+链接: https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa
+正文: 阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-02 17:16]
-标题: Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端
-链接: https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv
-正文: Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 00:00]
+标题: OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省
+链接: https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc
+正文: OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-02 16:17]
-标题: Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令
-链接: https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183
-正文: Anthropic 开发者关系的 Ado 在 Advent of Claude 2026 第二天介绍 Claude Code 的一个技巧，技能可以在 Claude 读取前先运行 shell 命令。在 SKILL.md 中写入 !`gh pr diff`，技能加载时真实 diff 就已就位，省去一轮&apos;让我看看 diff&apos;的等待。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 00:00]
+标题: OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史
+链接: https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8
+正文: OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。 🔗 阅读原文 via AIHOT · https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-02 10:43]
-标题: Mistral 发布生成内容标记与检测工具
-链接: https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr
-正文: Mistral 宣布在其产品与推理层上线生成内容标记和检测能力，采用水印和符合 C2PA 规范的元数据（含数字签名和时间戳）两层独立技术，并同步提供检测 API 和公开检测页面 mistral.ai/verify。Vibe 用户默认开启标记（OCR 和语音转录模型除外），Studio 和 API 用户默认关闭、可按调用选择启用；SaaS 客户无需配置即可使用，自托管客户需自行管理水印密钥和证书。 🔗 阅读原文 via AIHOT · https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 00:00]
+标题: Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持
+链接: https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap
+正文: Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。 🔗 阅读原文 via AIHOT · https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-02 09:00]
-标题: BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码
-链接: https://aihot.news/items/aluxkmd4dbekjysemas39mie5
-正文: BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。 🔗 阅读原文 via AIHOT · https://aihot.news/items/aluxkmd4dbekjysemas39mie5
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 23:54]
+标题: 实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现
+链接: https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1
+正文: 作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1
 
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-02 13:11]
-标题: China restricts exports of humanoid robots — and underlying tech
-链接: https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html
-正文: The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 21:01]
+标题: Grok Bot 工程负责人分享仓库智能体文本审计提示词
+链接: https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5
+正文: Lauren Tan 分享一个可复用提示词，用于审计仓库中面向智能体的非结构化文本（AGENTS.md、skills、cursor rules 等），将其尽可能替换为可执行代码、类型、lint 和测试。 🔗 阅读原文 via AIHOT · https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5
 
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-02 13:22]
-标题: Robots could be doing household chores in just 1-2 years, Chinese EV firm says
-链接: https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html
-正文: Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 20:29]
+标题: MiniMax M4 上线 OpenRouter 并支持视频输入
+链接: https://aihot.news/items/sa7x3ajy0luf53t3idq928zru
+正文: MiniMax 官方宣布 MiniMax M4 已上线 OpenRouter，并支持视频输入。作者补充说明视觉编码器每次对最多八帧采样帧做 cross-frame attention。引用的 OpenRouter 内容称该模型为旗舰开源权重多模态推理模型，总参数 2.74T、激活 66B，支持文本、图像和视频输入，上下文 1M，面向复杂软件工程、长程任务、computer use 和专业知识工作等智能体场景。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sa7x3ajy0luf53t3idq928zru
 
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-02 13:21]
-标题: Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips
-链接: https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html
-正文: Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 17:02]
+标题: Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言
+链接: https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0
+正文: Microsoft 发布语音识别模型 MAI Transcribe 2.5，支持 65 种语言、最多 10,000 个关键词偏置，价格 $0.10 每小时音频，一小时音频可在 6 秒内转写完成。 🔗 阅读原文 via AIHOT · https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0
 
-[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-03 00:00]
-标题: Geopolitics and the geometry of global trade: December 2026 update
-链接: https://www.mckinsey.com/mgi/our-research/global-trade-regional-updates
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 16:50]
+标题: Linear 推出 Documents 文档功能
+链接: https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm
+正文: Linear 推出 Documents 文档功能，为私有草稿、团队资源和公司知识提供独立于项目的存放处，已有约 8000 份文档从 Google Docs 和 Notion 迁入，包括公司手册。文档基于 Markdown，通过 MCP 智能体可查找、读取、创建和更新文档，支持版本历史与定时或事件触发的自动更新；文档打开速度在桌面端和网页端均低于一秒。 🔗 阅读原文 via AIHOT · https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm
 
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-03 08:31]
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 13:30]
+标题: 面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型
+链接: https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68
+正文: 面壁智能 OpenBMB 发布开源基础模型 MiniCPM5-15B-A2.5B，面向端侧智能体，总参数 15B、激活参数仅 2.5B。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 13:04]
+标题: 国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变
+链接: https://aihot.news/items/cixfia95kxof1q17n10fzpls1
+正文: 国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cixfia95kxof1q17n10fzpls1
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 08:00]
+标题: Ai2 发布开源视觉语言模型 Molmo 3，带来 3D 理解与空间定位能力
+链接: https://aihot.news/items/dkcn21py7fowx9fcu7elnyfor
+正文: Ai2 发布 Molmo 3，一个开放权重、数据和代码的视觉语言模型家族，包含 4B 和 8B 两个规格，将场景几何理解、3D 定位与空间和具身推理结合，同时保留 Molmo 2 的图像与视频理解能力。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dkcn21py7fowx9fcu7elnyfor
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 07:05]
+标题: MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文
+链接: https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2
+正文: MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2
+
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-04 05:17]
+标题: Top Chinese golf courses shut abruptly in 'biggest scale' crackdown
+链接: https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html
+正文: Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.
+
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-04 02:13]
+标题: Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan
+链接: https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html
+正文: Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.
+
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-03 19:08]
+标题: Regulator wants to rein in prediction markets' incentive programs, marketing practices
+链接: https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html
+正文: It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.
+
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-03 20:04]
+标题: Gold jumps almost 3% as bitcoin slides on latest encryption panic
+链接: https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html
+正文: Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.
+
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-03 16:13]
+标题: Major crypto political donors lend Trump Media $450 million to help repay debt
+链接: https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html
+正文: Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.
+
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-03 12:00]
+标题: Bitcoin vs. AI: Inside the high-stakes competition for capital
+链接: https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html
+正文: Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.
+
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-04 06:55]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-03 08:31]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-04 06:55]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
