@@ -1,20 +1,24 @@
-# ForwardPulse 原始情报收割 — 2026-12-04 06:55:53
-# 共计 31 条来自 6 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-04 15:34:18
+# 共计 31 条来自 7 个信息源
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-03 14:00]
-标题: Rethinking governance for AI at scale
-链接: https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/
-正文: The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint stage. DOWNLOAD THE REPORT This is an apt metaphor for how companies need to be thinking about AI governance right now: The most effective solutions must be built in as structural bedrock rather than bolted on as scaffolding. They should permeate every workflow by default, including how AI is built, bought, managed, and monitored. Greg Ulrich, chief AI and data officer at Mastercard, believes this level of embedded supervision is a prerequisite for responsible AI at scale. “The top AI governance programs are able to balance structural thinking with an ability to communicate and negotiate in ways that resonate with stakeholders,” he says. To dig into how organizations are accomplishing this (or falling short), MIT Technology Review Insights polled 250 enterprise leaders across seven industries about their AI governance preparedness. They were asked how confident they are in their own practices, what they require from their AI vendors, and how much of their AI gets formally reviewed before going live. The findings show that while embedded AI governance remains far from universal, some sectors have made more headway than others. Download the report This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-04 13:10]
+标题: The Download: Air-breathing satellites and AI’s drug industry takeover
+链接: https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/
+正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. It’s uncrowded, and satellites there could provide faster communications networks and sharper images of Earth’s surface. But there’s one big problem: atmospheric drag, which causes satellites to spiral ever lower until they burn up. A DARPA program aims to solve it with an air-breathing electric engine, which would use the thin air around it as propellant. But DARPA faces competition from Europe, India, and China, all vying to launch the first satellites with air-breathing engines. See who&#8217;s leading the race to use thin air. —David Hambling Here’s how AI is hijacking the drug industry from the inside In the film Captain Phillips, a hungry-looking pirate boards a cargo ship and delivers the memorable and menacing line: “I am the captain now.” Lately, Anthropic seems to be making a similar statement to the drug industry. Its CEO, Dario Amodei, claims that AI will turn Alzheimer’s disease, heart attacks, and mental illness into “relics of the past” in “less than a decade.” On their face, these claims are doubtful. And the drug giants aren&#8217;t standing still. Pfizer’s chief scientific officer, Chris Boshoff, says AI is already used “for everything.” The shift just isn&#8217;t as exciting as a pirate attack. Find out how AI is creeping into every part of drug development. —Antonio Regalado This story is from The Checkup, our weekly biotech newsletter. Sign up to receive it in your inbox every Thursday. The must-reads I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology. 1 Senators have accused Jensen Huang of lying about chip smugglingThey&#8217;re now weighing subpoenas for N
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-03 14:00]
-标题: Building for two complementary modes of AI work
-链接: https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/
-正文: To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails. The way that ask is handled is informed by a deliberate workflow design choice: Should the chatbot walk the customer through changing their settings, or execute the change itself? Ahmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should be less of a hard boundary and strike more of a balance between two complementary modes of AI work, which he calls teammates and operators. Bashir summarizes the difference between the two: “An AI teammate answers your questions and analyzes; it’s assistive and conversational. An AI operator takes actions, and it’s focused on driving outcomes.” Improving service via AI means building for both modes. Companies must be strategic in how they delegate tasks, establish oversight guardrails, and embed course-correction mechanisms for when things go off track. As AI-powered self-service takes off for both customer service and internal operations, organizations must be intentional about the data-access policies and architectures they’re putting in place. The limits of human-in-the-loop thinking According to Bashir, DevRev thinks about autonomy on a four-level scale (a hierarchy that resembles Gartner’s AI Agent Autonomy Levels): L1: Information retrieval. Answers high-volume, low-judgment questions (e.g., employee inquiries about vacation policies). L2: Bounded execution. Uses individual or account context to perform defined actions (e.g., resetting passwords after permission checks). L3: Policy interpretation. Weighs evidence, approvals, and excepti
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-04 10:00]
+标题: Here’s how AI is hijacking the drug industry from the inside
+链接: https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/
+正文: In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario Amodei, has been hiring biologists, buying biotech companies, and claiming that artificial intelligence will turn Alzheimer’s disease, heart attacks, and mental illness into “relics of the past” in “less than a decade.” In other words, AI is going to deliver better and cheaper cures so quickly that today’s pharmaceutical industry could become obsolescent. On their face, these claims are doubtful. Typically, a new drug spends seven years in human testing, a process that can’t be skipped with an algorithm. That alone means curing all of humanity’s ills in the same time frame is more than improbable. It’s impossible. What’s more, the tech industry has never created a successful drug company. Even though Google’s AI-drug spinout Isomorphic Labs raised a staggering $5 billion in November, the five-year-old company has yet to initiate any human trials.&nbsp; So while AI labs are loudly setting a fast course for cures, they are not yet organizations with proven ability to helm such a business. Creating a successful drug company takes more than discovering drugs; it involves manufacturing them,&nbsp; dealing with regulators, and even employing sales forces of several thousand people. “I’m not allowed to say that, but it’s nice that you do,” Chris Boshoff, the chief scientific officer and president of R&amp;D at Pfizer, one of the world’s top five drug companies, told me during an interview last month. Boshoff was being diplomatic because he isn’t looking to pick a fight with the AI industry. Far from it. Instead, he wanted to speak to MIT Technology Review in order to tout what Pfizer, known for developing a successful covid-19 vaccine, is doing to i
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-03 13:10]
-标题: The Download: A renewables power couple and encryption alarm bells
-链接: https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/
-正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power.The sun doesn’t always shine and the wind doesn’t always blow, so neither resource produces electricity all the time. But wind and solar operate on different daily and seasonal cycles, so pairing them can help build a cheap and reliable grid, according to a new analysis. The trick is meeting demand during extended periods of low wind and solar output, such as a weeklong stretch of cloudy, still days. Here’s what it will take to make the partnership between wind and solar work. This story is from The Spark, our weekly climate tech newsletter. Sign up to receive it in your inbox every Wednesday. The must-reads I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology. 1 Big Tech and the NSA are urging an immediate encryption upgradeThe NSA said AI labs have privately flagged new weaknesses. (WSJ $)+ Eight firms co-signed a warning, including Apple and Google. (NBC News)+ Emails, web traffic, and crypto wallets could all be exposed. (Axios)+ But officials say there&#8217;s no &#8220;immediate and widespread threat.&#8221; (BBC)+ Anthropic&#8217;s recent breakthrough was less alarming than expected. (MIT Technology Review) 2 Nvidia&#8217;s lawyer says the alleged spy asked Jensen Huang for a jobHis testimony also contradicted Huang&#8217;s in several places. (BBC)+ A lawmaker says the scandal reaches deep into Trump&#8217;s administration. (Axios)+ And the DOJ says Nvidia isn&#8217;t the target of any probe. (Bloomberg $)+ Silicon Valley’s spying problem goes beyond the company. (NYT $) 3 The White House has signale
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-04 10:00]
+标题: Air-breathing engines are in a race for the lowest Earth orbits
+链接: https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/
+正文: An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it as propellant. Most satellites occupy low Earth orbit, or LEO, which extends from 100 to 2,000 kilometers. Very low Earth orbit, or VLEO,&nbsp;is the lowest part of this range, extending from about 400 kilometers above the surface down to 100 kilometers. Some satellites already orbit in VLEO, but companies would like to use it more and operate there for a long time; the region is uncrowded, and being closer could enable faster communications networks and sharper images of Earth’s surface.&nbsp; There is one big problem: atmospheric drag. The conventional boundary between Earth’s atmosphere and space— known as the Kármán line—is set at 100 kilometers, but there is still air above that altitude. And even though it’s thinner than air at sea level by a factor of 3 million, it still has a significant effect on satellites, which are moving at speeds upwards of 17,000 miles per hour. Over time, the drag exerted by that air causes satellites to spiral ever lower until they burn up in the atmosphere. “If you don’t make up for drag with some form of propulsion in VLEO, you will start to deorbit fairly quickly,” says Michael Mulqueen, a project manager at the US Defense Advanced Research Projects Agency.&nbsp; Conventional propulsion currently keeps a few hundred satellites in VLEO—at least until their fuel runs out. But Mulqueen heads a DARPA program called Otter, which aims to develop and demonstrate an air-breathing electric propulsion engine. The engine would use the thin air around it as propellant, enabling satellites to operate in VLEO indefinitely.&nbsp; And this is a race: DARPA has competition from Europe, India, and China, all vying to be the fir
+
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-04 15:30]
+标题: Ash: a leading Physical AI model built for the edge
+链接: https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
 
 [来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-04 00:00]
 标题: Welcome Qwen 4: Cutting-edge intelligence on-device
@@ -23,6 +27,16 @@
 [来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-03 15:55]
 标题: Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
 链接: https://huggingface.co/blog/allenai/molmo3
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 12:00]
+标题: MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文
+链接: https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i
+正文: MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token，官方称其在编码、领域知识、RSI、芯片设计等多个任务上处于中国和开源模型的智能前沿。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 11:23]
+标题: 据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%
+链接: https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm
+正文: 据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 03:37]
 标题: 腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver
@@ -94,26 +108,6 @@
 链接: https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm
 正文: Linear 推出 Documents 文档功能，为私有草稿、团队资源和公司知识提供独立于项目的存放处，已有约 8000 份文档从 Google Docs 和 Notion 迁入，包括公司手册。文档基于 Markdown，通过 MCP 智能体可查找、读取、创建和更新文档，支持版本历史与定时或事件触发的自动更新；文档打开速度在桌面端和网页端均低于一秒。 🔗 阅读原文 via AIHOT · https://aihot.news/items/umsqqc2wuh2pgsuzsb9xurilm
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 13:30]
-标题: 面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型
-链接: https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68
-正文: 面壁智能 OpenBMB 发布开源基础模型 MiniCPM5-15B-A2.5B，面向端侧智能体，总参数 15B、激活参数仅 2.5B。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uoe9i1e84aptoxgf8nhk6zp68
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 13:04]
-标题: 国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变
-链接: https://aihot.news/items/cixfia95kxof1q17n10fzpls1
-正文: 国内首起 AI 服务提供者涉黄获刑案于 12 月 3 日上午在上海市第一中级人民法院二审当庭宣判，两名被告人分别获刑四年、一年半，刑期不变，罪名从一审的制作淫秽物品牟利罪改为制作、传播淫秽物品牟利罪。案涉 AI 伴侣应用 Alien Chat 被查明通过编写、修改系统提示词突破大语言模型道德限制输出淫秽内容，App 注册用户 11.6 万人、付费用户 2.4 万人，收取会员充值费 363 万余元。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cixfia95kxof1q17n10fzpls1
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 08:00]
-标题: Ai2 发布开源视觉语言模型 Molmo 3，带来 3D 理解与空间定位能力
-链接: https://aihot.news/items/dkcn21py7fowx9fcu7elnyfor
-正文: Ai2 发布 Molmo 3，一个开放权重、数据和代码的视觉语言模型家族，包含 4B 和 8B 两个规格，将场景几何理解、3D 定位与空间和具身推理结合，同时保留 Molmo 2 的图像与视频理解能力。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dkcn21py7fowx9fcu7elnyfor
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-03 07:05]
-标题: MiniMax 发布开源多模态 MoE 模型 MiniMax-M4，2.74T 总参数、1M token 上下文
-链接: https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2
-正文: MiniMax 发布开源权重多模态 MoE 模型 MiniMax-M4，总参数 2.74T，每 token 激活 66B，支持 1M token 上下文窗口，权重即将开放。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lh39lmgejvzjio6dieq32pkd2
-
 [来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-04 05:17]
 标题: Top Chinese golf courses shut abruptly in 'biggest scale' crackdown
 链接: https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html
@@ -139,15 +133,20 @@
 链接: https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html
 正文: Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.
 
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-03 12:00]
-标题: Bitcoin vs. AI: Inside the high-stakes competition for capital
-链接: https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html
-正文: Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.
+[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-04 00:00]
+标题: Heeding the call to serve: An interview with Doug Beck
+链接: https://www.mckinsey.com/industries/public-sector/our-insights/heeding-the-call-to-serve-an-interview-with-doug-beck
+正文: The former Apple executive, combat veteran, and Defense Innovation Unit director discusses service-oriented leadership, AI’s fundamental questions, and how collaboration can shape America’s future.
 
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-04 06:55]
+[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-04 00:00]
+标题: Author Talks: Why broken hierarchies are so hard to fix
+链接: https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-why-broken-hierarchies-are-so-hard-to-fix
+正文: Hierarchies can help organizations thrive—or leave employees competing for power and recognition. Stanford professor Nir Halevy explores what separates healthy hierarchies from harmful ones.
+
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-04 15:34]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-04 06:55]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-04 15:34]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
