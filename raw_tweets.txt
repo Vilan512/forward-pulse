@@ -1,20 +1,10 @@
-# ForwardPulse 原始情报收割 — 2026-12-05 03:59:32
-# 共计 21 条来自 6 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-05 13:02:57
+# 共计 16 条来自 6 个信息源
 
 [来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-04 13:10]
 标题: The Download: Air-breathing satellites and AI’s drug industry takeover
 链接: https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/
 正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. It’s uncrowded, and satellites there could provide faster communications networks and sharper images of Earth’s surface. But there’s one big problem: atmospheric drag, which causes satellites to spiral ever lower until they burn up. A DARPA program aims to solve it with an air-breathing electric engine, which would use the thin air around it as propellant. But DARPA faces competition from Europe, India, and China, all vying to launch the first satellites with air-breathing engines. See who&#8217;s leading the race to use thin air. —David Hambling Here’s how AI is hijacking the drug industry from the inside In the film Captain Phillips, a hungry-looking pirate boards a cargo ship and delivers the memorable and menacing line: “I am the captain now.” Lately, Anthropic seems to be making a similar statement to the drug industry. Its CEO, Dario Amodei, claims that AI will turn Alzheimer’s disease, heart attacks, and mental illness into “relics of the past” in “less than a decade.” On their face, these claims are doubtful. And the drug giants aren&#8217;t standing still. Pfizer’s chief scientific officer, Chris Boshoff, says AI is already used “for everything.” The shift just isn&#8217;t as exciting as a pirate attack. Find out how AI is creeping into every part of drug development. —Antonio Regalado This story is from The Checkup, our weekly biotech newsletter. Sign up to receive it in your inbox every Thursday. The must-reads I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology. 1 Senators have accused Jensen Huang of lying about chip smugglingThey&#8217;re now weighing subpoenas for N
-
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-04 10:00]
-标题: Here’s how AI is hijacking the drug industry from the inside
-链接: https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/
-正文: In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario Amodei, has been hiring biologists, buying biotech companies, and claiming that artificial intelligence will turn Alzheimer’s disease, heart attacks, and mental illness into “relics of the past” in “less than a decade.” In other words, AI is going to deliver better and cheaper cures so quickly that today’s pharmaceutical industry could become obsolescent. On their face, these claims are doubtful. Typically, a new drug spends seven years in human testing, a process that can’t be skipped with an algorithm. That alone means curing all of humanity’s ills in the same time frame is more than improbable. It’s impossible. What’s more, the tech industry has never created a successful drug company. Even though Google’s AI-drug spinout Isomorphic Labs raised a staggering $5 billion in November, the five-year-old company has yet to initiate any human trials.&nbsp; So while AI labs are loudly setting a fast course for cures, they are not yet organizations with proven ability to helm such a business. Creating a successful drug company takes more than discovering drugs; it involves manufacturing them,&nbsp; dealing with regulators, and even employing sales forces of several thousand people. “I’m not allowed to say that, but it’s nice that you do,” Chris Boshoff, the chief scientific officer and president of R&amp;D at Pfizer, one of the world’s top five drug companies, told me during an interview last month. Boshoff was being diplomatic because he isn’t looking to pick a fight with the AI industry. Far from it. Instead, he wanted to speak to MIT Technology Review in order to tout what Pfizer, known for developing a successful covid-19 vaccine, is doing to i
-
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-04 10:00]
-标题: Air-breathing engines are in a race for the lowest Earth orbits
-链接: https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/
-正文: An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it as propellant. Most satellites occupy low Earth orbit, or LEO, which extends from 100 to 2,000 kilometers. Very low Earth orbit, or VLEO,&nbsp;is the lowest part of this range, extending from about 400 kilometers above the surface down to 100 kilometers. Some satellites already orbit in VLEO, but companies would like to use it more and operate there for a long time; the region is uncrowded, and being closer could enable faster communications networks and sharper images of Earth’s surface.&nbsp; There is one big problem: atmospheric drag. The conventional boundary between Earth’s atmosphere and space— known as the Kármán line—is set at 100 kilometers, but there is still air above that altitude. And even though it’s thinner than air at sea level by a factor of 3 million, it still has a significant effect on satellites, which are moving at speeds upwards of 17,000 miles per hour. Over time, the drag exerted by that air causes satellites to spiral ever lower until they burn up in the atmosphere. “If you don’t make up for drag with some form of propulsion in VLEO, you will start to deorbit fairly quickly,” says Michael Mulqueen, a project manager at the US Defense Advanced Research Projects Agency.&nbsp; Conventional propulsion currently keeps a few hundred satellites in VLEO—at least until their fuel runs out. But Mulqueen heads a DARPA program called Otter, which aims to develop and demonstrate an air-breathing electric propulsion engine. The engine would use the thin air around it as propellant, enabling satellites to operate in VLEO indefinitely.&nbsp; And this is a race: DARPA has competition from Europe, India, and China, all vying to be the fir
 
 [来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-04 15:30]
 标题: Ash: a leading Physical AI model built for the edge
@@ -41,9 +31,9 @@
 正文: Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 22:19]
-标题: SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH
+标题: SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据
 链接: https://aihot.news/items/rdickp8zooc1r408faowh23p6
-正文: SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。文章梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rdickp8zooc1r408faowh23p6
+正文: SemiAnalysis 长文分析美国对华 AI 芯片政策升级，指出贸易统计显示经马来西亚、印尼中转的 AI 芯片走私规模巨大，中国自中国台湾地区进口服务器价值报为台湾地区出口的 75 倍，隐含 ASP 达 35 万至 45 万美元。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rdickp8zooc1r408faowh23p6
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 21:43]
 标题: Amazon 发布 Chronos-3：用自然语言引导时间序列预测
@@ -75,30 +65,15 @@
 链接: https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg
 正文: OpenAI for Government 宣布与加州州政府达成全州协议，向州和地方政府的约 4000 万居民服务机构开放 AI 工具。符合条件的机构可免每用户月度平台费使用 ChatGPT Enterprise，用量享 50% 折扣，无最低席位数或消费承诺，接入需通过加州的 OpenAI 清单提交 Form 20A；该合作属于 OneGov 2.0 计划的一部分。 🔗 阅读原文 via AIHOT · https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 12:00]
-标题: MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文
-链接: https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i
-正文: MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token，官方称其在编码、领域知识、RSI、芯片设计等多个任务上处于中国和开源模型的智能前沿。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 11:23]
-标题: 据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%
-链接: https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm
-正文: 据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm
-
 [来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-04 22:49]
 标题: Odds that Jensen Huang departs Nvidia again rise after congressional testimony
 链接: https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html
 正文: Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.
 
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-04 05:17]
-标题: Top Chinese golf courses shut abruptly in 'biggest scale' crackdown
-链接: https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html
-正文: Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.
-
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-05 03:59]
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-05 13:02]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-05 03:59]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-05 13:02]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
