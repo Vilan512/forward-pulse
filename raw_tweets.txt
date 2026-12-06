@@ -1,50 +1,25 @@
-# ForwardPulse 原始情报收割 — 2026-12-05 21:38:53
-# 共计 10 条来自 4 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-06 02:53:32
+# 共计 5 条来自 4 个信息源
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-05 01:29]
-标题: 英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查
-链接: https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej
-正文: 英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在&apos;重大缺陷&apos;，原因是高管未能营造适当的&apos;高层基调&apos;。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-06 00:00]
+标题: Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude
+链接: https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi
+正文: Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-05 00:00]
-标题: Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密
-链接: https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2
-正文: Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。 🔗 阅读原文 via AIHOT · https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 23:11]
-标题: OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标
-链接: https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez
-正文: 彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 22:50]
-标题: Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上
-链接: https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu
-正文: Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 22:19]
-标题: SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据
-链接: https://aihot.news/items/rdickp8zooc1r408faowh23p6
-正文: SemiAnalysis 长文分析美国对华 AI 芯片政策升级，指出贸易统计显示经马来西亚、印尼中转的 AI 芯片走私规模巨大，中国自中国台湾地区进口服务器价值报为台湾地区出口的 75 倍，隐含 ASP 达 35 万至 45 万美元。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rdickp8zooc1r408faowh23p6
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-04 21:43]
-标题: Amazon 发布 Chronos-3：用自然语言引导时间序列预测
-链接: https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp
-正文: Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 (Large) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。 🔗 阅读原文 via AIHOT · https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-05 18:43]
+标题: François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全
+链接: https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0
+正文: François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0
 
 [来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-05 16:58]
 标题: Trump just signed a law to speed up energy projects. What it means for consumers and businesses
 链接: https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html
 正文: A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.
 
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-04 22:49]
-标题: Odds that Jensen Huang departs Nvidia again rise after congressional testimony
-链接: https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html
-正文: Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.
-
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-05 21:38]
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-06 02:53]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-05 21:38]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-06 02:53]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
