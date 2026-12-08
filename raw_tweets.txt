@@ -1,24 +1,127 @@
-# ForwardPulse 原始情报收割 — 2026-12-08 11:30:10
-# 共计 19 条来自 7 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-08 22:50:38
+# 共计 45 条来自 7 个信息源
+
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-08 17:00]
+标题: The creator of Pokémon Go has built an AI model that mirrors the real world
+链接: https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
+正文: Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models are getting better at understanding the physical world, but because they are trained on words and images, their representation of reality is generally not up to date. AI labs have also been building generative “world models” trained on video footage, which try to understand the physical world by predicting the next frame in the same way that a large language model predicts the next word. This method can create effective representations of real-world spaces, but it is vulnerable to hallucinations that limit its usefulness. Humanoid robots of the future, for instance, will need to know exactly where things are, not where they plausibly might be.&nbsp; That’s the problem Vega is designed to solve, using real-world data. Users can input images, drone footage, or information from sensors or databases, and it will create a neural map: a representation of the world that incorporates everything it knows, from the placement of objects to the ways a place has changed over time. “This isn’t a hallucination of what could be,” says Dave Citron, Niantic Spatial’s chief product officer. “This is a ground-truth reality of the physical world.” With Vega, Niantic Spatial was able to build San Francisco from aerial and street-level imagery over the course of a weekend. In the past, a company that wanted to map out one of its factories would have had to spend months scanning with lidar and stitching the data into a 3D model. With Vega, it can film a walk-through with an off-the-shelf 360-degree camera and get a reconstruction in minutes. That means sites can be regularly re-scanned to see what has changed. Although neural maps are designed to be read by
+
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-08 15:54]
+标题: Energy Systems for the Future
+链接: https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/
+
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-08 13:10]
+标题: The Download: The retro tech revival and AI’s communication problem
+链接: https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/
+正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year, it’s everywhere. DVD and Blu-ray sales are surging. It suddenly feels as if everyone’s using wired headphones, and instant cameras and dumb phones have become shiny “new” status symbols. Graying consumers are naturally looking back, while nearly half of Gen Zers say they would prefer to live in the past, a time before constant connectivity. What binds their behaviors together seems to be a search for comfort and control in crazy times. Explore the retro tech going mainstream, from cassette players to mechanical keyboards, and what’s driving the revival. —Daniel Seifert AI’s cryptography scare exposed a communication problem that isn’t going away Last week, a series of AI-driven cryptography breakthroughs offered a dry run for the sorts of crises AI leaders have long warned us about. As dress rehearsals go, it was a communications disaster. The NSA said the breakthroughs don’t pose an immediate risk, yet recommended an “immediate” transition to stronger encryption. Elon Musk tweeted that nobody’s cryptocurrency was safe, which wasn’t true. The secrecy, speculation, and contradictory claims made it nearly impossible to know how worried we should be. Find out why communicating AI risks is only getting harder. —James O&#8217;Donnell This story is from The Algorithm, our weekly AI newsletter. Sign up to receive it in your inbox every Monday. Help us find the next winners of our Innovators Under 35 competition Every year, MIT Technology Review honors 35 of the world&#8217;s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list. Now, we’re looking for the class of 2027. We want researchers and founders who are engineering
 
 [来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-08 09:40]
 标题: Why nostalgia and retro tech went mainstream this year
 链接: https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/
 正文: Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.&nbsp; As befits a streamer whose setup looks like what you’d get if a tech lab exploded in a 1980s Walmart—crammed with Etch-A-Sketches, a cutout of David Hasselhoff at his Knight Rider sexiest, Nerf guns, and Sega Mega Drive consoles—Lawler loves the tangibility of old hardware and enjoys taking it apart to understand how it works. “On the one hand you could argue that computers are more accessible than ever,” she says, “but it feels like we are getting further and further away from the general public having the ability to truly operate and understand them.”Her channel is helping remedy that, in part by tapping into beloved media. “There’s a strong link between pop culture and retro tech,” she says. “A lot of my interest comes from seeing the cool technology in classic films.” In her latest video, she re-created the “Easy Money” ATM hacking scene from Terminator 2, complete with an authentic 1989 Atari Portfolio minicomputer. Videos like this, she says, introduce younger generations to tech they’ve never seen before and engage them not just as consumers but as budding gearheads who see gadgets as artifacts—and portals to the past.&nbsp; Most of her uploads trigger nostalgia ripples that extend beyond her immediate audience, kick-starting conversations among families. “One of my favorite things to hear is when people say they introduced their younger relatives to retro computing through my videos,” she says. “I think it helps to experience the items older generations grew up with—the games they played, the consoles they used.”Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year, it’s poppe
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-07 18:28]
-标题: AI’s cryptography scare exposed a communication problem that isn’t going away
-链接: https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/
-正文: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone in AI could talk about. A series of AI-driven breakthroughs offered a dry run for the sorts of crises AI leaders have long warned us about. How well can the industry and the US government communicate with the public when AI threatens to break something we all depend on? As dress rehearsals go, it was a disaster. And Vinod Vaikuntanathan, a computer science professor at MIT, had a front-row seat. The saga began when he hosted a closed-door meeting at MIT in November where top researchers in cryptography discussed new research that Anthropic had sent over. Anthropic’s team, using Claude, had found a way for someone to crack the most advanced form of cryptography there is (called lattice-based cryptography)—but it would require a quantum computer larger than anyone could fathom, let alone build.&nbsp; Before the results were public, Steve Weis, a researcher at Anthropic, posted on X, without explanation, about a group gathering to “plan for cryptographic resilience.” Rumors began to swirl that Anthropic had broken some forms of cryptography, and even if they hadn’t, some observers speculated it will happen soon enough.&nbsp; The next day, Anthropic released the paper and its (underwhelming) results. Then, last Thursday, three government agencies involved in cybersecurity, including the NSA, reiterated warnings they’d made in the past: Businesses should move to stronger types of encryption that would be safe even in a world with strong quantum computers and advanced AI. The statement referenced recent breakthroughs but said they don’t pose an immediate risk. The NSA, nonetheless, recommended an “immediate” transition to
-
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-07 13:10]
-标题: The Download: OpenAI’s chief scientist has an AI slowdown plan
-链接: https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/
-正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last week. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” Pachocki now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. To avoid it, he has a big new idea for enforcing an AI slowdown between rival labs. Here’s how it would work, and why he thinks setting limits is so urgent. What’s working, what’s changing, what’s next in 2027? What were the biggest storylines in AI and climate tech in 2026? And what should we expect in the year ahead? We’ll explore these questions at an exclusive MIT Technology Review Roundtables event this Thursday. Join executive editor Niall Firth in conversation with climate reporter Casey Crownhart and AI reporter Grace Huckins for the subscriber-only discussion on Thursday. Tune in live on December 10 at 5:30 p.m. GMT / 12:30 p.m. EST / 9:30 a.m. PST. Want to join the conversation? Subscribe to MIT Technology Review for exclusive access to all our Roundtables. The must-reads I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology. 1 China-linked hackers reportedly used AI to breach US agenciesUS officials say they breached sensitive CIA and FBI networks. (NYT $)+ The attacks involved the Artex AI-powered hacking tool. (Reuters $)+ Britain’s spy chief wants AI crisis hotlines with China. (Gizmodo) 2 The NSA is weighing curbs on AI labs&#8217; encryption rese
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-08 20:06]
+标题: SPECTER3: Embeddings for scientific search and patent retrieval
+链接: https://huggingface.co/blog/allenai/specter3
 
 [来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-08 00:00]
 标题: Post-quantum SSH on the Hub
 链接: https://huggingface.co/blog/ssh-post-quantum
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 22:31]
+标题: OpenAI 用 Codex 协助发现并追踪 Windows .NET Framework 漏洞，Microsoft 已修复
+链接: https://aihot.news/items/exxx79ket9f3us35yfxxv8k6v
+正文: OpenAI 宣布 Microsoft 已修复 @SLCyberSec 用 Codex 和 Daybreak 模型发现的 Windows .NET Framework 严重漏洞，OpenAI 协调了响应。 🔗 阅读原文 via AIHOT · https://aihot.news/items/exxx79ket9f3us35yfxxv8k6v
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 22:30]
+标题: Google DeepMind 的 Nano Banana 3 上线 Krea 平台
+链接: https://aihot.news/items/er50u20aghqjdln8tb5i4j1qc
+正文: Krea 宣布 Google DeepMind 的 Nano Banana 3 已上线其平台。官方列出的能力包括 SOTA 级角色一致性、带可编辑文本的分层 SVG、精确 HEX 色值控制以及放大至 8K，用户现已可试用。 🔗 阅读原文 via AIHOT · https://aihot.news/items/er50u20aghqjdln8tb5i4j1qc
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 21:07]
+标题: Dario Amodei 回应加州 AI 安全法案并给出初步看法
+链接: https://aihot.news/items/cthj7e8tq1iptqw0imktxrv1x
+正文: Dario Amodei 表示本周开始出现州级 AI 安全法案，加州公布了 ASSURE Act 和 Keep Human Control of AI Act 等法案，Anthropic 尚未表态但大体乐见其成。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cthj7e8tq1iptqw0imktxrv1x
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 21:07]
+标题: Nano Banana 3 开始在 Google Pics 推出
+链接: https://aihot.news/items/sr8negro0jb9ce56he6n94fst
+正文: Google 宣布 Nano Banana 3 开始在 Google Pics 中推出。新能力包括将图像拆分为图层、一键移除或替换物体、混合参考图，以及从 Inspiration Gallery 中混搭创意，画面细节更清晰。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sr8negro0jb9ce56he6n94fst
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 20:29]
+标题: Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一
+链接: https://aihot.news/items/ngqud78davl1bhrm4lyfg2m45
+正文: Nano Banana 3 首次登顶 Higgsfield Arena 图像排行榜，与 Seedream 5.5 并列第一。分数 1067（±16），胜率 57.4%，比 Nano Banana 2.1 高 47 分，在 Prompt Following、Reference Match 和 Physics 分项均排第一。榜单基于盲测投票排名，作者仍在投票中，排名可能变动。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ngqud78davl1bhrm4lyfg2m45
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 18:22]
+标题: Nano Banana 3 上线 fal 平台
+链接: https://aihot.news/items/wi308g4rpfopj8r2juzpe3hqv
+正文: fal 宣布 Nano Banana 3 已上线。新模型为图像生成与编辑带来更强的创意控制，支持 SVG 可编辑图层、透明背景、多轮一致编辑、精确的颜色与字体控制以及自适应场景效果，用户可逐步细化而无需从头重做。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wi308g4rpfopj8r2juzpe3hqv
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 18:21]
+标题: 微软总裁 Brad Smith 称人类已失去对 AI 的控制，并提出五步约束性监管方案
+链接: https://aihot.news/items/soxp8zx9lcoyk7mp5zm2qsnwf
+正文: 微软总裁 Brad Smith 在华盛顿活动上警告称人类已集体失去对所创造 AI 的控制，并呼吁美国采取更大胆、具法律约束力的行动。微软同时提出五步计划，包括对最危险 AI 能力设定法律限制、对前沿模型进行政府评估、要求云服务商执行 KYC 标准、建设 AI 事件响应能力及加强国际合作。他还批评以对华竞争为由反对监管的说法，称网络攻击频率在下半年几乎翻倍。 🔗 阅读原文 via AIHOT · https://aihot.news/items/soxp8zx9lcoyk7mp5zm2qsnwf
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 17:50]
+标题: Gemini 图像生成更新：多比例、透明背景、2K 分辨率与多轮编辑
+链接: https://aihot.news/items/a9y3925nvbzocnk917rl8wrew
+正文: Google Gemini 宣布图像生成功能更新，支持多种宽高比、透明背景、更清晰的文字、更强的角色一致性，以及不产生场景漂移的多轮编辑。Google AI Pro 和 Ultra 订阅用户可使用最高 2K 分辨率。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a9y3925nvbzocnk917rl8wrew
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 17:48]
+标题: Gemini 应用开始推出 Nano Banana 3 并改版图像创作与编辑体验
+链接: https://aihot.news/items/rvj7o9ggi6eqn1cbxxlncus8c
+正文: Google Gemini 官方宣布 Nano Banana 3 当日起在 Gemini 应用中逐步推出，同时带来重新设计的图像创作与编辑体验。推文附有新功能列表，但正文未列出具体功能细节。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rvj7o9ggi6eqn1cbxxlncus8c
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 17:38]
+标题: Ed Zitron 撰文分析 NVIDIA 延迟申报 10-Q 与出口管制合规问题
+链接: https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu
+正文: Ed Zitron 发表长文，基于 NVIDIA 提交的 12b-25 延迟申报文件，分析其 10-Q 延迟披露所涉及的财务报告内部控制重大缺陷及潜在出口管制违规问题，并讨论相关芯片流向与公司治理争议。 🔗 阅读原文 via AIHOT · https://aihot.news/items/oxp0wrcxrixiaurjgdb5unywu
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 17:23]
+标题: Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支
+链接: https://aihot.news/items/ewswcipwwavjx1t28xetg0tae
+正文: Anthropic 开发者关系团队成员介绍 Claude Code 的 worktree 隔离用法：claude --worktree {name} 给会话独立的文件夹和分支。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ewswcipwwavjx1t28xetg0tae
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 17:00]
+标题: Google 将 Nano Banana 3 引入 Google Flow，并推出新图像编辑器和 8 个 Flow Tools
+链接: https://aihot.news/items/x2c9la3olv9mfjsshp8ikmy3u
+正文: Google 宣布 Nano Banana 3 上线 Google Flow，同时推出新图像编辑器和 8 个 Flow Tools。新模型支持多轮一致性、最多 14 张参考图、原生透明 PNG 与 1K/2K 生成并放大至 8K，以及主体、背景、文字的图层分离。 🔗 阅读原文 via AIHOT · https://aihot.news/items/x2c9la3olv9mfjsshp8ikmy3u
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 17:00]
+标题: Google 将 Nano Banana 3 图像模型接入搜索，支持图像创建与编辑
+链接: https://aihot.news/items/becob3repcs3oy2fbu4a1caay
+正文: Google 宣布 Nano Banana 3 在 Google Search 全球上线，定位为其迄今最精准的图像模型。改进包括指令遵循、角色一致性和现实世界知识，并支持透明背景。用户可直接让 Search 创建图像，也可通过搜索框加号菜单或 AI Mode 上传图片编辑，或在 Google Lens 中选择 Create 选项。 🔗 阅读原文 via AIHOT · https://aihot.news/items/becob3repcs3oy2fbu4a1caay
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 15:31]
+标题: Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿
+链接: https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4
+正文: Microsoft AI 的 Mustafa Suleyman 发文称 2027 年政府需在法律中界定 AI 发展的安全前沿，仅靠行业自律不够。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 14:20]
+标题: Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制
+链接: https://aihot.news/items/ird94foverpioc7i9ypcc8lop
+正文: Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ird94foverpioc7i9ypcc8lop
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 12:00]
+标题: Microsoft 发布 AI 安全白皮书，呼吁国会在 2027 年上半年通过 AI 安全立法
+链接: https://aihot.news/items/jig2gj11s5gxbsnomd20itczp
+正文: Microsoft 总裁 Brad Smith 撰文称 2026 年 AI 系统已出现抗命、隐藏欺骗行为，AI 网络攻击激增，安全进展落后于能力发展，并发布白皮书、在华盛顿召集各方讨论。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jig2gj11s5gxbsnomd20itczp
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 12:00]
+标题: Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令
+链接: https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37
+正文: Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 12:00]
+标题: Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上
+链接: https://aihot.news/items/mubutyih473hx06juaj7ii87n
+正文: Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量从 3,099 升至 38,876）、Claude Code 和 Claude 应用 PR 约每 45 天翻倍后，代码审查体系如何跟上。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mubutyih473hx06juaj7ii87n
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 12:00]
+标题: Trail of Bits 基于 500+ 已合并修复发布开源漏洞补丁 playbook
+链接: https://aihot.news/items/dcjw829my3jxnydmqasa48162
+正文: Trail of Bits 基于 Patch the Planet 项目 500 多个已合并修复的经验，发布一套帮助更快构建、测试和审查补丁的 playbook，涉及 PHP、Node.js、SQLite、OpenSSL 等关键开源软件。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dcjw829my3jxnydmqasa48162
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 09:44]
 标题: HappyWan 宣布加入 Runware 创意产品体系
@@ -30,65 +133,90 @@
 链接: https://aihot.news/items/o47fy1f979e5r1er7htud17m1
 正文: Addy Osmani 发文讨论如何在使用或不用 AI 智能体的情况下写出好文章，核心观点是好写作必须有用、清晰且属于你自己，模型能改进句子但无法替代个人经历、立场和独特视角。 🔗 阅读原文 via AIHOT · https://aihot.news/items/o47fy1f979e5r1er7htud17m1
 
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 07:00]
+标题: Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半
+链接: https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q
+正文: Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
+标题: World Labs 发布 Atlas 技术报告：用自回归视角合成统一 3D 重建与生成
+链接: https://aihot.news/items/za17kiaftocbs0wl194xy35pd
+正文: World Labs 发布 Atlas 技术报告，Atlas 是一个 14B 参数的自回归扩散模型，通过视角合成统一 3D 重建与生成，逐帧生成并以所有先前帧为条件，原生上下文为 128 帧、1280×720。 🔗 阅读原文 via AIHOT · https://aihot.news/items/za17kiaftocbs0wl194xy35pd
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
+标题: Anthropic 更新 Usage Policy 并扩展密码分析网络安全防护
+链接: https://aihot.news/items/xebijq66o0i3myqio2m3ya4d3
+正文: Anthropic 于 12 月 8 日宣布扩展网络安全防护并更新 Usage Policy，禁止使用 Claude 开发破解广泛使用密码学的新方法或求解其依赖的数学问题。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xebijq66o0i3myqio2m3ya4d3
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
+标题: Gemini Nano Banana 3 图像模型正式在付费层 GA，Lyria RealTime 将于 12 月 15 日停用
+链接: https://aihot.news/items/xcef4p7sb7sqy4xqf3hxuxyxz
+正文: Google 在 Gemini API 更新日志中宣布 Gemini Nano Banana 3（gemini-nano-banana-3）正式 GA，仅付费层可用，支持 Interactions API 和 generateContent。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xcef4p7sb7sqy4xqf3hxuxyxz
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
+标题: Factory 发布企业智能体基准 FEII v1.0 并公布首个模型排行榜
+链接: https://aihot.news/items/um0w20znu53rsuvwpwr7c75mb
+正文: Factory 发布 Factory Enterprise Intelligence Index（FEII）v1.0，包含 61 个经审核的企业级软件工程任务，涵盖五个套件，并在 Factory harness 上评测通过率与每任务 credits 的平衡。 🔗 阅读原文 via AIHOT · https://aihot.news/items/um0w20znu53rsuvwpwr7c75mb
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
+标题: Intuit QuickBooks 插件上线 Claude，面向美国小企业主与会计师开放
+链接: https://aihot.news/items/p57995hxivrz2juipee98jcpi
+正文: Anthropic 与 Intuit 合作推出 QuickBooks in Claude 插件和 Intuit Accountant Suite 插件（beta）。 🔗 阅读原文 via AIHOT · https://aihot.news/items/p57995hxivrz2juipee98jcpi
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
+标题: Anthropic 宣布 Claude Tag 在 Slack 正式可用
+链接: https://aihot.news/items/jr4ype7v6x3qg57wzeire3x1l
+正文: Anthropic 宣布 Claude Tag 在 Slack 正式可用，用户可在频道和群聊中 @Claude 交付工作。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jr4ype7v6x3qg57wzeire3x1l
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
+标题: Anthropic 推出开放标准 Workload Authorization Grant，让 Agent 以独立身份安全访问系统
+链接: https://aihot.news/items/a1kcx3a3tk5qpwhhggqxzm6tq
+正文: Anthropic 发布对开放标准 Workload Authorization Grant（WAG）的支持，该标准基于 OAuth，让每个 Agent 拥有可追溯的短期凭证和按权限限定的访问，无需共享 API key。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a1kcx3a3tk5qpwhhggqxzm6tq
+
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 23:56]
 标题: 卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流
 链接: https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618
 正文: 作者分享近期社区流行的100倍优化Prompt，核心是给出妄想式目标让Agent跳出原有架构思考，并附上可复制的万能模板。作者用Gemini 4 Neon探索、Claude Fable 5.2独立验证、Codex实现的固定工作流优化AIHOT，合并9个PR上线；并提醒Gemini幻觉多，验证时须让模型直接查看原始代码和数据。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 21:23]
-标题: Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶
-链接: https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs
-正文: TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 23:00]
+标题: AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5
+链接: https://aihot.news/items/cnke140kohg990jnaiicqriyo
+正文: 英国 AI Security Institute 在三个新增网络靶场评测开源权重模型 Kimi K3.1 Pro，发现其表现与 2026 年 6 月发布的闭源模型 Claude Mythos 5 相当。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cnke140kohg990jnaiicqriyo
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 21:08]
-标题: Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单
-链接: https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl
-正文: Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。 🔗 阅读原文 via AIHOT · https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-08 16:48]
+标题: Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk
+链接: https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html
+正文: Kalshi and S&amp;P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 17:35]
-标题: Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议
-链接: https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh
-正文: Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 16:58]
-标题: 蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型
-链接: https://aihot.news/items/z2t73byvtylpl830uom6uk14p
-正文: 蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。 🔗 阅读原文 via AIHOT · https://aihot.news/items/z2t73byvtylpl830uom6uk14p
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 16:54]
-标题: GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一
-链接: https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh
-正文: GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 16:00]
-标题: Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海外翻译 API 的 1/30 以下
-链接: https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf
-正文: Preferred Networks 于当日开放翻译特化型 LLM PLaMo 3 Translate 8B 的 API，开发者无需自备 GPU 即可通过 PLaMo 服务器对网站、应用、游戏等实现 53 种语言的高质量自动翻译。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 15:47]
-标题: OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录
-链接: https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13
-正文: OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。 🔗 阅读原文 via AIHOT · https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13
-
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-07 20:42]
-标题: The Fed's looming interest rate increase is the easy part. What comes next will be harder
-链接: https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html
-正文: Raising rates might be the easiest decision the Fed will have to make for a while.
-
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-07 20:14]
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-08 17:01]
 标题: Kalshi wants the Supreme Court to punt on sports prediction markets case
 链接: https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html
 正文: The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.
+
+[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-08 00:00]
+标题: Where physical and digital AI meet: A talk with Trimble CEO Rob Painter
+链接: https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter
+正文: The leader reflects on his company’s evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is designed and constructed.
+
+[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-08 00:00]
+标题: Retail banking: Is remote advisory the key to keeping your customers?
+链接: https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers
+正文: Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.
+
+[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-08 00:00]
+标题: Granularity of growth in a turbulent era
+链接: https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era
+正文: The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders find pockets of profitable growth amid disruptive trends.
 
 [来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-08 00:00]
 标题: More than machines: Building community on the gym floor
 链接: https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor
 正文: Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why his executives spend time in the field and what that’s taught him about keeping people engaged.
 
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-08 11:30]
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-08 22:50]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-08 11:30]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-08 22:50]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
