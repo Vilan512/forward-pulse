@@ -1,60 +1,80 @@
-# ForwardPulse 原始情报收割 — 2026-12-07 10:47:01
-# 共计 12 条来自 5 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-08 00:12:32
+# 共计 16 条来自 5 个信息源
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 00:00]
-标题: OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量
-链接: https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp
-正文: OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-07 18:28]
+标题: AI’s cryptography scare exposed a communication problem that isn’t going away
+链接: https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/
+正文: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone in AI could talk about. A series of AI-driven breakthroughs offered a dry run for the sorts of crises AI leaders have long warned us about. How well can the industry and the US government communicate with the public when AI threatens to break something we all depend on? As dress rehearsals go, it was a disaster. And Vinod Vaikuntanathan, a computer science professor at MIT, had a front-row seat. The saga began when he hosted a closed-door meeting at MIT in November where top researchers in cryptography discussed new research that Anthropic had sent over. Anthropic’s team, using Claude, had found a way for someone to crack the most advanced form of cryptography there is (called lattice-based cryptography)—but it would require a quantum computer larger than anyone could fathom, let alone build.&nbsp; Before the results were public, Steve Weis, a researcher at Anthropic, posted on X, without explanation, about a group gathering to “plan for cryptographic resilience.” Rumors began to swirl that Anthropic had broken some forms of cryptography, and even if they hadn’t, some observers speculated it will happen soon enough.&nbsp; The next day, Anthropic released the paper and its (underwhelming) results. Then, last Thursday, three government agencies involved in cybersecurity, including the NSA, reiterated warnings they’d made in the past: Businesses should move to stronger types of encryption that would be safe even in a world with strong quantum computers and advanced AI. The statement referenced recent breakthroughs but said they don’t pose an immediate risk. The NSA, nonetheless, recommended an “immediate” transition to
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-06 23:56]
-标题: AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元
-链接: https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5
-正文: 作者梳理了近期AI与密码学危机的完整时间线。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-07 13:10]
+标题: The Download: OpenAI’s chief scientist has an AI slowdown plan
+链接: https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/
+正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last week. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” Pachocki now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. To avoid it, he has a big new idea for enforcing an AI slowdown between rival labs. Here’s how it would work, and why he thinks setting limits is so urgent. What’s working, what’s changing, what’s next in 2027? What were the biggest storylines in AI and climate tech in 2026? And what should we expect in the year ahead? We’ll explore these questions at an exclusive MIT Technology Review Roundtables event this Thursday. Join executive editor Niall Firth in conversation with climate reporter Casey Crownhart and AI reporter Grace Huckins for the subscriber-only discussion on Thursday. Tune in live on December 10 at 5:30 p.m. GMT / 12:30 p.m. EST / 9:30 a.m. PST. Want to join the conversation? Subscribe to MIT Technology Review for exclusive access to all our Roundtables. The must-reads I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology. 1 China-linked hackers reportedly used AI to breach US agenciesUS officials say they breached sensitive CIA and FBI networks. (NYT $)+ The attacks involved the Artex AI-powered hacking tool. (Reuters $)+ Britain’s spy chief wants AI crisis hotlines with China. (Gizmodo) 2 The NSA is weighing curbs on AI labs&#8217; encryption rese
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-06 22:56]
-标题: 消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究
-链接: https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9
-正文: 据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。 🔗 阅读原文 via AIHOT · https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-07 11:21]
+标题: OpenAI’s chief scientist: “We must establish a stopping point”
+链接: https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+正文: Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.”The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. This summer it went electric. Both Pachocki’s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns.&nbsp; Pachocki typically avoids the limelight and gives few interviews. But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. I caught up with him via video call to talk about a new idea he has for how AI companies could compare their progress and enforce any future commitments to slow down the pace of development—as well as why it’s more urgent than ever to find common ground. In particular, he thinks that a proprietary measure that labs use to track the performance of their models, called perplexity, is a better yardstick for advances in AI than standard benchmarks. Pachocki thinks this year’s huge leaps forward in math are a sign of what’s to come in the development of AI itself. And he thinks we won’t see just an acceleration in pace, but big leaps in the way AI is built. And they could come in a matter of months.&nbsp;&nbsp; “Just earlier this year we were still having discussions about, like, can AI be a useful tool for a math grad student, right? It’s clearly gone way beyond that. And I think we’re going to see that in other domains,” Pachocki said. In particular, thanks to progress in recursive self-improvement (using AI to he
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-06 21:21]
-标题: Anthropic 员工讲解 Claude 聊天内交互式可视化的用法
-链接: https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx
-正文: Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。 🔗 阅读原文 via AIHOT · https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 23:56]
+标题: 卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流
+链接: https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618
+正文: 作者分享近期社区流行的100倍优化Prompt，核心是给出妄想式目标让Agent跳出原有架构思考，并附上可复制的万能模板。作者用Gemini 4 Neon探索、Claude Fable 5.2独立验证、Codex实现的固定工作流优化AIHOT，合并9个PR上线；并提醒Gemini幻觉多，验证时须让模型直接查看原始代码和数据。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-06 19:05]
-标题: Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成
-链接: https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp
-正文: Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。 🔗 阅读原文 via AIHOT · https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 21:23]
+标题: Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶
+链接: https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs
+正文: TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-06 17:26]
-标题: YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成
-链接: https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6
-正文: Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 21:08]
+标题: Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单
+链接: https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl
+正文: Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。 🔗 阅读原文 via AIHOT · https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-06 17:10]
-标题: Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频
-链接: https://aihot.news/items/xxoh229389ls5p4v77o8sx32a
-正文: Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xxoh229389ls5p4v77o8sx32a
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 17:35]
+标题: Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议
+链接: https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh
+正文: Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-06 13:00]
-标题: Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金
-链接: https://aihot.news/items/is5kvohl0trevkcn7y0exjn48
-正文: Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。 🔗 阅读原文 via AIHOT · https://aihot.news/items/is5kvohl0trevkcn7y0exjn48
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 16:58]
+标题: 蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型
+链接: https://aihot.news/items/z2t73byvtylpl830uom6uk14p
+正文: 蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。 🔗 阅读原文 via AIHOT · https://aihot.news/items/z2t73byvtylpl830uom6uk14p
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 16:54]
+标题: GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一
+链接: https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh
+正文: GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 15:47]
+标题: OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录
+链接: https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13
+正文: OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。 🔗 阅读原文 via AIHOT · https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 08:00]
+标题: Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率
+链接: https://aihot.news/items/eekcf18ngib653b02wbk1r3me
+正文: Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至 100 米网格，覆盖美国本土及加拿大、墨西哥部分地区，输出风速、温度和露点地图及置信区间。 🔗 阅读原文 via AIHOT · https://aihot.news/items/eekcf18ngib653b02wbk1r3me
+
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-07 20:42]
+标题: The Fed's looming interest rate increase is the easy part. What comes next will be harder
+链接: https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html
+正文: Raising rates might be the easiest decision the Fed will have to make for a while.
+
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-07 20:14]
+标题: Kalshi wants the Supreme Court to punt on sports prediction markets case
+链接: https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html
+正文: The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.
 
 [来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-07 00:52]
 标题: China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’
 链接: https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html
 正文: Modern China's first generation of entrepreneurs face a business transition test.
 
-[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-07 00:00]
-标题: Where trailblazer meets tradition: Figen Ulgen at Daiichi Life Group
-链接: https://www.mckinsey.com/industries/financial-services/our-insights/where-trailblazer-meets-tradition-figen-ulgen-at-daiichi-life-group
-正文: Daiichi’s group chief data and AI officer talks about trading speed for stewardship, protecting lifetime employment in the age of AI, and why success by 2030 means no one will notice the AI at all.
-
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-07 10:47]
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-08 00:12]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-07 10:47]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-08 00:12]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
