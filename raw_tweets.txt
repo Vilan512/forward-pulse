@@ -1,5 +1,5 @@
-# ForwardPulse 原始情报收割 — 2026-12-08 22:50:38
-# 共计 45 条来自 7 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-09 07:22:46
+# 共计 36 条来自 6 个信息源
 
 [来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-08 17:00]
 标题: The creator of Pokémon Go has built an AI model that mirrors the real world
@@ -24,9 +24,30 @@
 标题: SPECTER3: Embeddings for scientific search and patent retrieval
 链接: https://huggingface.co/blog/allenai/specter3
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-08 00:00]
-标题: Post-quantum SSH on the Hub
-链接: https://huggingface.co/blog/ssh-post-quantum
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-09 00:37]
+标题: Anthropic 员工演示 Claude artifact 连接应用的使用方式与权限控制
+链接: https://aihot.news/items/mrq0eibgqalokxhfren2xxklk
+正文: Anthropic 开发者关系员工 Ado 演示 Claude artifact 如何连接外部应用：首次使用时 Claude 会列出将调用的应用和工具并请求批准，可单独关闭某个工具，让看板只能读 Asana 而不能修改，自定义 connector 也支持。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mrq0eibgqalokxhfren2xxklk
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-09 00:30]
+标题: 面壁智能 MiniCPM5-15B-A2.5B 以 123 分获 CMO 2026 金牌，分享端侧高阶推理实践
+链接: https://aihot.news/items/yguvvu6jwme5dffumdqk84se8
+正文: 面壁智能宣布端侧模型 MiniCPM5-15B-A2.5B 在 CMO 2026 决赛中与人类选手同场限时 4.5 小时作答，以 123 分（满分 126 分）获官方金牌认定，此前 IMO 2026 自测取得 32 分、超过 29 分金牌线，全程完全离线完成。 🔗 阅读原文 via AIHOT · https://aihot.news/items/yguvvu6jwme5dffumdqk84se8
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-09 00:04]
+标题: 实测Nano Banana 3：长板极长的偏科生图模型
+链接: https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws
+正文: 作者实测Google发布的Nano Banana 3生图模型，认为其长板极长，新增图层拆分、透明通道PNG直出、精准编辑、HEX色号、SVG直出和8K超分（API一次0.34美金）等能力，但生图质量几乎没有提升。作者指出该模型基模仍是Gemini 3.6 Flash而非Gemini 4，并给出图层拆分通用提示词模板和编辑时明确不改内容的技巧。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ynpl04b0gleuga71kwpn9m7ws
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-09 00:00]
+标题: OpenRouter 实测 Claude Skills：按需加载如何在三个阶段节省 token
+链接: https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi
+正文: OpenRouter 用 20 个技能库在 Claude Sonnet 5.5、GPT-6 Luna 和 DeepSeek V4.1 Flash 上测试 Claude Skills 的按需加载机制，180 次运行中按需加载比把全部技能放进 system prompt 减少 91% 到 94% 输入 token。 🔗 阅读原文 via AIHOT · https://aihot.news/items/blpi5hbslnf3730uzue2zkhhi
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 23:30]
+标题: MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源
+链接: https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m
+正文: MiniMax 发布 Agent 产品 MiniMax Code，在覆盖软件工程、终端、浏览器与桌面操作、深度检索的 230 个综合任务上盲测 8 款主流 Harness，得分 57.59% 与最高分 Claude Code（58.18%）统计无显著差异，单任务 Token 减少 57.1%，加权成本降低 55.1%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 22:31]
 标题: OpenAI 用 Codex 协助发现并追踪 Windows .NET Framework 漏洞，Microsoft 已修复
@@ -128,60 +149,15 @@
 链接: https://aihot.news/items/ftt31yg8l6rbd9i4gljkie8j0
 正文: HappyWan 官方宣布其视频模型 HappyWan（Wan4.0）已接入 Runware 创意产品体系，并感谢相关支持者。引用 Runware 的介绍称，该模型上线首日即开放，为阿里一体化视频模型，单次生成最长 45 秒并带原生音频（此前 Wan3.0 为 30 秒），支持最高 1080p 输出、每请求最多 50 张参考图、10 段参考视频和 10 段参考音频、首帧/尾帧控制、单次多处定点编辑与视频扩展，模型 ID 为 alibaba:happywan@0，价格自 $0.05 per second 起。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ftt31yg8l6rbd9i4gljkie8j0
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 07:12]
-标题: Addy Osmani 谈有或没有智能体的好写作
-链接: https://aihot.news/items/o47fy1f979e5r1er7htud17m1
-正文: Addy Osmani 发文讨论如何在使用或不用 AI 智能体的情况下写出好文章，核心观点是好写作必须有用、清晰且属于你自己，模型能改进句子但无法替代个人经历、立场和独特视角。 🔗 阅读原文 via AIHOT · https://aihot.news/items/o47fy1f979e5r1er7htud17m1
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-09 06:03]
+标题: Jamie Dimon, David Solomon to attend White House AI security meeting
+链接: https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html
+正文: CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 07:00]
-标题: Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半
-链接: https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q
-正文: Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
-标题: World Labs 发布 Atlas 技术报告：用自回归视角合成统一 3D 重建与生成
-链接: https://aihot.news/items/za17kiaftocbs0wl194xy35pd
-正文: World Labs 发布 Atlas 技术报告，Atlas 是一个 14B 参数的自回归扩散模型，通过视角合成统一 3D 重建与生成，逐帧生成并以所有先前帧为条件，原生上下文为 128 帧、1280×720。 🔗 阅读原文 via AIHOT · https://aihot.news/items/za17kiaftocbs0wl194xy35pd
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
-标题: Anthropic 更新 Usage Policy 并扩展密码分析网络安全防护
-链接: https://aihot.news/items/xebijq66o0i3myqio2m3ya4d3
-正文: Anthropic 于 12 月 8 日宣布扩展网络安全防护并更新 Usage Policy，禁止使用 Claude 开发破解广泛使用密码学的新方法或求解其依赖的数学问题。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xebijq66o0i3myqio2m3ya4d3
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
-标题: Gemini Nano Banana 3 图像模型正式在付费层 GA，Lyria RealTime 将于 12 月 15 日停用
-链接: https://aihot.news/items/xcef4p7sb7sqy4xqf3hxuxyxz
-正文: Google 在 Gemini API 更新日志中宣布 Gemini Nano Banana 3（gemini-nano-banana-3）正式 GA，仅付费层可用，支持 Interactions API 和 generateContent。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xcef4p7sb7sqy4xqf3hxuxyxz
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
-标题: Factory 发布企业智能体基准 FEII v1.0 并公布首个模型排行榜
-链接: https://aihot.news/items/um0w20znu53rsuvwpwr7c75mb
-正文: Factory 发布 Factory Enterprise Intelligence Index（FEII）v1.0，包含 61 个经审核的企业级软件工程任务，涵盖五个套件，并在 Factory harness 上评测通过率与每任务 credits 的平衡。 🔗 阅读原文 via AIHOT · https://aihot.news/items/um0w20znu53rsuvwpwr7c75mb
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
-标题: Intuit QuickBooks 插件上线 Claude，面向美国小企业主与会计师开放
-链接: https://aihot.news/items/p57995hxivrz2juipee98jcpi
-正文: Anthropic 与 Intuit 合作推出 QuickBooks in Claude 插件和 Intuit Accountant Suite 插件（beta）。 🔗 阅读原文 via AIHOT · https://aihot.news/items/p57995hxivrz2juipee98jcpi
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
-标题: Anthropic 宣布 Claude Tag 在 Slack 正式可用
-链接: https://aihot.news/items/jr4ype7v6x3qg57wzeire3x1l
-正文: Anthropic 宣布 Claude Tag 在 Slack 正式可用，用户可在频道和群聊中 @Claude 交付工作。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jr4ype7v6x3qg57wzeire3x1l
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-08 00:00]
-标题: Anthropic 推出开放标准 Workload Authorization Grant，让 Agent 以独立身份安全访问系统
-链接: https://aihot.news/items/a1kcx3a3tk5qpwhhggqxzm6tq
-正文: Anthropic 发布对开放标准 Workload Authorization Grant（WAG）的支持，该标准基于 OAuth，让每个 Agent 拥有可追溯的短期凭证和按权限限定的访问，无需共享 API key。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a1kcx3a3tk5qpwhhggqxzm6tq
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 23:56]
-标题: 卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流
-链接: https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618
-正文: 作者分享近期社区流行的100倍优化Prompt，核心是给出妄想式目标让Agent跳出原有架构思考，并附上可复制的万能模板。作者用Gemini 4 Neon探索、Claude Fable 5.2独立验证、Codex实现的固定工作流优化AIHOT，合并9个PR上线；并提醒Gemini幻觉多，验证时须让模型直接查看原始代码和数据。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-07 23:00]
-标题: AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5
-链接: https://aihot.news/items/cnke140kohg990jnaiicqriyo
-正文: 英国 AI Security Institute 在三个新增网络靶场评测开源权重模型 Kimi K3.1 Pro，发现其表现与 2026 年 6 月发布的闭源模型 Claude Mythos 5 相当。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cnke140kohg990jnaiicqriyo
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-09 02:19]
+标题: Jensen Huang spotlight hides bigger shift in U.S.-China tech race
+链接: https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html
+正文: China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.
 
 [来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-08 16:48]
 标题: Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk
@@ -193,30 +169,10 @@
 链接: https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html
 正文: The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.
 
-[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-08 00:00]
-标题: Where physical and digital AI meet: A talk with Trimble CEO Rob Painter
-链接: https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/where-physical-and-digital-ai-meet-a-talk-with-trimble-ceo-rob-painter
-正文: The leader reflects on his company’s evolution from GPS pioneer to construction technology leader and on how AI could transform the way the built world is designed and constructed.
-
-[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-08 00:00]
-标题: Retail banking: Is remote advisory the key to keeping your customers?
-链接: https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers
-正文: Neobanks and AI agents are reshaping customer expectations. Remote advisory offers retail banks a way to compete by deepening customer relationships.
-
-[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-08 00:00]
-标题: Granularity of growth in a turbulent era
-链接: https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/granularity-of-growth-in-a-turbulent-era
-正文: The growth engines of the past decade are faltering, but others are accelerating. New technologies can help leaders find pockets of profitable growth amid disruptive trends.
-
-[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-08 00:00]
-标题: More than machines: Building community on the gym floor
-链接: https://www.mckinsey.com/industries/consumer-packaged-goods/our-insights/more-than-machines-building-community-on-the-gym-floor
-正文: Informed customers aren’t always loyal ones. Life Fitness / Hammer Strength CEO Jim Pisani explains why his executives spend time in the field and what that’s taught him about keeping people engaged.
-
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-08 22:50]
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-09 07:22]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-08 22:50]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-09 07:22]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
