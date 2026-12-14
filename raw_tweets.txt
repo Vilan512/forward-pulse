@@ -1,35 +1,25 @@
-# ForwardPulse 原始情报收割 — 2026-12-13 18:41:18
-# 共计 7 条来自 3 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-14 08:24:41
+# 共计 5 条来自 3 个信息源
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-14 00:16]
+标题: Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU
+链接: https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h
+正文: Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。 🔗 阅读原文 via AIHOT · https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-13 21:00]
+标题: Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx
+链接: https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj
+正文: Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-13 11:22]
 标题: 数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境
 链接: https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh
 正文: OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。 🔗 阅读原文 via AIHOT · https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-13 03:17]
-标题: OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变
-链接: https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd
-正文: OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-12 22:48]
-标题: GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个
-链接: https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c
-正文: Arena 发布 Agent Arena Index 数据，GPT-6.3 Astra (Max) 排名第 2（前代 6.2 为第 13），使 OpenAI 成为仅次于 Anthropic 的第 2 名实验室。 🔗 阅读原文 via AIHOT · https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-12 20:10]
-标题: https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20
-链接: https://aihot.news/items/ds20e77g90x1qy6extieyq8ek
-正文: https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&amp;s=20 🔗 阅读原文 via AIHOT · https://aihot.news/items/ds20e77g90x1qy6extieyq8ek
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-12 19:00]
-标题: Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格
-链接: https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s
-正文: Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s
-
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-13 18:41]
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-14 08:24]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-13 18:41]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-14 08:24]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
