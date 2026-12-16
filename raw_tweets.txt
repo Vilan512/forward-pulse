@@ -1,37 +1,103 @@
-# ForwardPulse 原始情报收割 — 2026-12-16 13:00:16
-# 共计 20 条来自 7 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-16 21:34:57
+# 共计 30 条来自 7 个信息源
+
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-16 14:10]
+标题: The Download: The internet’s bot takeover and introducing AI @ Work
+链接: https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/
+正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&nbsp; The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&nbsp; That’s the headline finding from Cloudflare’s latest yearly review, a kind of Spotify Wrapped for the entire world’s browsing history. It also shows that AI training has overtaken search engines as the driving force behind this bot activity. But the primacy of the internet’s bot army is just one of its findings.&nbsp; Find out which viral trends went global, and the one thing that got people to stop browsing for a few minutes this year. —Amit Katwala Introducing AI @ Work For more than 125 years, we’ve been writing about the ways technology is changing the world. Starting in January, we’re taking that coverage in a new direction with a guide to incorporating AI into enterprises and daily working lives. AI @ Work will bring you stories from the edge of business transformation. You’ll find case studies, explainers, and advice, plus cautionary stories about everything from failed pilots to agents run amok. There are no best practices yet. So we’re here to help you figure them out Here’s what to expect from AI @ Work—and how to sign up. —Mat Honan MIT Technology Review Narrated: Child-monitoring apps might need a reboot Digital harms have become the defining fear of American parents. In response, they’re increasingly turning to content-monitoring apps that scan their children’s texts, photos, emails, and chats, issuing alerts whenever an algorithm flags something it deems dangerous. These tools have had genuine successes, preventing suicide attempts, intercepting predators, and averting school shootings. But they can also cause harm themselves, from false alarms that get kids punished to anxieties 
+
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-16 14:00]
+标题: Bots have taken over the internet. The data confirms it
+链接: https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/
+正文: The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&nbsp; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey who’s looking at what online. “By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar. The primacy of the internet’s bot army is just one of the review’s findings about how the web is changing. Read on to find out which viral trends really did go global, and what one thing actually got people to stop browsing for a few minutes. Send in the bots Cloudflare first revealed over the summer that, according to its own bot detection algorithm, about three in five HTTP requests were coming from bots rather than humans. The largest identifiable subset of those bots actually came from Google, which still operates a search engine somewhere underneath all those AI features, and uses search crawlers to index websites as it has done for decades. But its share of traffic (among web crawlers that identify themselves) fell from 37% in January to 26% in November, as bot traffic from OpenAI and Apple shot up. Cloudflare says that when it grouped the bots by their purpose, a striking trend emerged: Search crawlers have almost been overtaken by bots trawling the web for data to train AI models. Human traffic also increased, so it’s not as if people are being replaced by bots online. And in fact, as the use of AI agents increases, it’s possible that a lot of that bot traffic is being conducted on behalf of a human anyway. Instead of 
+
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-16 13:30]
+标题: Modernizing enterprise infrastructure for AI
+链接: https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/
+正文: For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they’ve also projected that half of critical enterprise applications will live outside centralized public cloud locations by 2027. DOWNLOAD THE REPORT This trajectory is happening for a few reasons. AI is the most obvious catalyst, but data sovereignty and regulatory requirements are other potent influences. Cyber resilience is a third motivator: As ransomware and other attacks force companies to think beyond prevention and prioritize business continuity, companies are giving more weight to environments where they can tightly control access and swiftly restore operations. Still, the on-premises environments enterprises are returning to are not the ones they remember from the cloud-dominant era of the mid-2010s. The term “on-prem” once implied an isolated setup: The data center was the data center, the cloud was the cloud, and the two didn’t really commingle. But in recent years, hybrid architectures have established greater reciprocity. Modern on-prem environments now integrate directly with public cloud services, and both environments are often managed via the same tooling. Now the focus is turning to what belongs where. Companies must determine which environment best suits the requirements of each workload based on economics, performance, governance, and resilience needs. As a result, Octavian Tanase, chief product officer at Hitachi Vantara, believes that we’re entering a new era of infrastructure planning. “The most effective approach is not just thinking of infrastructure or cloud-first or on-prem first. It’s a workload-smart, data-aware, resilient-by-design,
+
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-16 13:00]
+标题: Making data security an advantage in the AI era
+链接: https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/
+正文: From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information. The tension is already having an impact. Research by Seagate Technology has found that nearly 70% of enterprise data goes unused, in part because of security concerns. For businesses, the answer may lie in rethinking the role of data security. Rather than treating it as a compliance benchmark that limits access, organizations can build protection into their data infrastructure, allowing teams to use information more freely while maintaining control over how it is accessed and processed. Data tokenization is one approach: Unlike traditional masking, which removes certain properties of data, tokenization can preserve those properties for downstream applications such as analytics and AI. Vince Goveas, director of product management at Capital One Software, has seen the challenges of securing data at enterprise scale firsthand. Capital One was among the first large enterprises to move to the public cloud, a transition that raised two fundamental questions. &#8220;How do you federate access across business lines? That was the first problem. And how do you maintain strict data security and compliance at scale without turning your central IT into a bottleneck?&#8221; explains Goveas. That experience led it to develop an in-house tokenization solution, later brought to market as Capital One Software’s Databolt. Today, tokenization serves as the foundational layer that helps keep Capital One’s data both protected and usable downstream. Rather than maintaining separate, locked down copies of data for operational workflows versus analytical use cases, Capital One tokenizes sensitive data before i
 
 [来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-16 10:00]
 标题: Introducing AI @ Work
 链接: https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/
 正文: For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having on the world. Starting in January, we’re taking that coverage in a new direction, to help our audience incorporate these advanced technologies into their enterprises and daily working lives. AI @ Work will bring you stories from the edge of business transformation. We’ll talk to leaders who have successfully integrated new AI technologies into their workplace. You’ll find case studies, explainers, and advice designed to ground you in your decision-making. We’ll look at new tools and products, and show how they can be integrated into existing enterprises. You’ll hear from the executives, economists, and educators at the forefront of this change about what they think lies ahead. We will even bring you cautionary stories born of experience—about everything from failed pilots to too much tokenmaxxing to agents run amok—so you can avoid similar mistakes. We pride ourselves on our history of covering important developments in AI, long before they break through to the mainstream. We were the first outlet to bring you the story of OpenAI’s mission drift. We broke new ground on tracking AI’s energy consumption. We were early to identify AI’s possibilities for coding, the emerging data center backlash, the importance of world models, and the rise of China’s open-source models. The list goes on. We plan to bring that same spirit of getting ahead of the game to AI @ Work. Although AI remains a frontier technology, it has also become decidedly mainstream. Already, it is transforming enterprises of every size in every field as it becomes increasingly integrated into the workplace. And with those integrations have come a host of new questions about budgets, compliance, productivity
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-15 13:10]
-标题: The Download: Teaching robots to move and the AI clone economy
-链接: https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/
-正文: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. To make progress in execution, most of the field has turned to imitation. This means learning from a person who steers the robot through a task for many hours, so that the robot can imitate the movements. I don’t think it’s enough to get us there. Imitation teaches neither the speed nor the ability to recover from failure that real work requires. Those come only from practice, which means reinforcement learning in simulation. Here’s why it’s the best way for robots to learn. We might be easier to clone than we think&nbsp; —James O&#8217;Donnell In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys). I was asking him all about his experience getting paid to train an AI clone of himself. A burgeoning wave of startups is trying to simulate the preferences and behavior of real people with AI. If you hate what these companies are selling, it might be because you think there’s something about each of us that an AI model could never hope to capture.&nbsp; But my call with the kidney doctor left me wondering: What if we are more predictable than we think?&nbsp; Here’s why the answer might leave you feeling deflated. This story is from The Algorithm, our weekly AI newsletter. Sign up to receive it in your inbox every Monday. Who deserves a spot on our 2027 Innovators Under 35 list? Every year since 1999, MIT Technology Review has honored 35 of the world&#8217;s brightest young minds. Now, we want your help to find the class of 2027. We’re looking for researchers and founders who are engineering 
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-16 12:20]
+标题: Hugging Face Memo Series
+链接: https://huggingface.co/blog/huggingface/hugging-face-memo-series-security
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-15 18:00]
-标题: NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
-链接: https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model
+[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-16 00:00]
+标题: tokenizers v1.0.0: Faster. Correct. Everywhere.
+链接: https://huggingface.co/blog/tokenizers-v1-release
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-15 15:47]
-标题: Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation
-链接: https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 20:48]
+标题: 四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布
+链接: https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh
+正文: 四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-15 15:13]
-标题: Building Robust and Domain-Adapted Tabular Foundation Models
-链接: https://huggingface.co/blog/ibm-research/rad-tfm
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 20:00]
+标题: Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1
+链接: https://aihot.news/items/au5oijc16fue2ullwb7olq9b3
+正文: Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/au5oijc16fue2ullwb7olq9b3
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 19:41]
+标题: GPT-6.3 Astra 在 ARC-AGI-3 Verified 上取得 100% 成绩
+链接: https://aihot.news/items/fs8xncfrkzytocys6yoyqj01u
+正文: 作者转发 @arcprize 的测试结果，GPT-6.3 Astra 在 ARC-AGI（Verified）上，ARC-AGI-3 为 100.0%（$12.9K，provider adapter）和 83.0%（$22.1K，standard），ARC-AGI-2 为 95.8%（$0.66/task），ARC-AGI-1 为 98.5%（$0.17/task）。ARC Prize 称其以标准测试框架在 ARC-AGI-3 上取得 83.0% 的 SOTA 分数。 🔗 阅读原文 via AIHOT · https://aihot.news/items/fs8xncfrkzytocys6yoyqj01u
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 19:29]
+标题: Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口
+链接: https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk
+正文: Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景，部分正常账号被误封。封禁针对账号农场转售访问、大规模知识蒸馏、网络攻击，以及在不支持的国家使用或规避封禁新建账号。被误封用户应登录被封账号通过 http://claude.ai/restricted 申诉，而不是重新注册账号。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 19:00]
+标题: Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天
+链接: https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y
+正文: Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。 🔗 阅读原文 via AIHOT · https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 18:08]
+标题: Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人
+链接: https://aihot.news/items/cmx71k7ishpwnecmcqn5yih4k
+正文: Google Labs 宣布在 Notebook 中逐步推出沉浸式音频概览，是对原有播客格式的最大升级。新功能支持添加音乐和音效、最多 10 位主持人并自定义其角色（如双主播、主持加嘉宾等）。目前面向 Pro 和 Ultra 用户的移动端与网页端开放，未来几周内将逐步覆盖免费用户。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cmx71k7ishpwnecmcqn5yih4k
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 17:11]
+标题: Perplexity 开放 Hydra 1 Flash 模型权重并发布论文
+链接: https://aihot.news/items/wq2dn5mf6u18g5c40xl5dmv4k
+正文: Perplexity 宣布 Hydra 1 Flash 模型权重与独立 harness 现已开放，论文 PDF 发布在 r2cdn.perplexity.ai/research/perplexity-hydra-1.pdf。权重托管于 Hugging Face 的 perplexity-ai/hydra-1-flash 仓库，代码位于 GitHub 的 perplexityai/hydra 仓库。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wq2dn5mf6u18g5c40xl5dmv4k
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 16:00]
+标题: Google DeepMind 发布前沿网络安全模型 Gemini Titanium
+链接: https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n
+正文: Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。 🔗 阅读原文 via AIHOT · https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 14:21]
+标题: 实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法
+链接: https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr
+正文: 作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频、改 PPT 和多 Agent 协同等任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 03:04]
 标题: Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量
 链接: https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv
 正文: Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在不到 50% 的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 01:30]
-标题: 实测OpenAI Skydive：语音操控Mac桌面剪辑改PPT，附额度账与省积分用法
-链接: https://aihot.news/items/p5pt633ifle576smo30507j8c
-正文: 作者实测OpenAI新上线的Skydive，仅靠语音就完成了刷X记选题、剪映粗剪导出两分钟视频和反复改PPT等桌面操作，全程未碰键鼠。Skydive底层为GPT-6.1 Terra，默认速度比旧版快17倍，500美元档最快模式快26倍；它按秒扣额度并与Codex共享每周总额度，100美元一周约够用5小时。 🔗 阅读原文 via AIHOT · https://aihot.news/items/p5pt633ifle576smo30507j8c
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 00:00]
+标题: Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进
+链接: https://aihot.news/items/rt1ew50f3v53gqbwuuh4rs5t1
+正文: Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rt1ew50f3v53gqbwuuh4rs5t1
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 00:00]
+标题: DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4
+链接: https://aihot.news/items/pipqitd25lumq17n3pn8wi2rk
+正文: Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。 🔗 阅读原文 via AIHOT · https://aihot.news/items/pipqitd25lumq17n3pn8wi2rk
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-16 00:00]
+标题: Gemini API 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1
+链接: https://aihot.news/items/k4vhvqtxn3oeyegfalr808lyr
+正文: Gemini API 宣布 Gemini Live 1（gemini-live-1）正式可用，覆盖免费和付费层，支持 Live Interactions API 与 BidiGenerateContent 两种接入，提供 70+ 种语言和 2000+ 预设声音。 🔗 阅读原文 via AIHOT · https://aihot.news/items/k4vhvqtxn3oeyegfalr808lyr
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-15 23:56]
 标题: 实测分享 GPT-6.3 Astra 的 5 种多模态玩法，从笔迹还原到自动配音
@@ -43,55 +109,40 @@
 链接: https://aihot.news/items/ao74grk99lajqn93fjqds0ape
 正文: ChatGPT 宣布 dotmail 向 Plus 用户开放，Plus、Pro 和 Business 用户可让 dot 用自己的邮箱地址收发邮件、代发消息并回复任务。dot 收到他人邮件时只在获得用户许可或按事先指示行动，且始终自我介绍、默认把用户留在 cc，除非用户另行设置。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ao74grk99lajqn93fjqds0ape
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-15 20:19]
-标题: Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击
-链接: https://aihot.news/items/fhgfnjaowuz2vla2xx2bc0c83
-正文: Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。 🔗 阅读原文 via AIHOT · https://aihot.news/items/fhgfnjaowuz2vla2xx2bc0c83
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-16 21:06]
+标题: Charles Schwab's thinkorswim trading platform experiencing outage
+链接: https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html
+正文: Users of the online trading platform's desktop version reported issues on Wednesday morning, which the company confirmed it was aware of in the afternoon.
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-15 18:00]
-标题: Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作
-链接: https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd
-正文: Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-16 20:13]
+标题: Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken
+链接: https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html
+正文: U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-15 18:00]
-标题: OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行
-链接: https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319
-正文: OpenAI 描述了一种新的利用技术“动态怪机编程”：让模型在漏洞利用运行期间读取目标的实时堆内存状态并动态定制 payload 与利用路径。在针对 NGINX HTTP/2 漏洞的高负载测试中，硬编码利用脚本每次都停止，而使用 GPT‑6 Cyber 的智能体利用在同样条件下每次都实现代码执行，还能在运行时判断 AVX-512 支持。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-16 19:37]
+标题: Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry
+链接: https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html
+正文: Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-15 17:30]
-标题: Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例
-链接: https://aihot.news/items/xevabqh4io2zi61cs88bk24tr
-正文: Google DeepMind 介绍了科学家如何用 Antigravity 中的 Gemini 4 加速科研，涵盖量子计算、蛋白质设计和开源模拟等案例。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xevabqh4io2zi61cs88bk24tr
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-15 16:50]
-标题: WorkBuddy 现已支持体验 GPT-6.3 Astra
-链接: https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1
-正文: WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在同等套餐下提供比 GPT-6.2 Astra 多 3 倍的用量。 🔗 阅读原文 via AIHOT · https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-15 15:11]
-标题: Nvidia 据报道暂停向中国出口部分 AI 芯片
-链接: https://aihot.news/items/f2jls7x5b06no75au1d7qedp3
-正文: 据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。 🔗 阅读原文 via AIHOT · https://aihot.news/items/f2jls7x5b06no75au1d7qedp3
-
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-15 19:25]
-标题: Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory
-链接: https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html
-正文: There is a seven-in-10 chance that the S&amp;P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.
-
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-15 20:34]
-标题: New York Fed President Williams points to more rate hikes, cites AI's impact
-链接: https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html
-正文: Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.
+[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-16 00:00]
+标题: Competing in an escalation era: Six strategies for tech, media, and telecom
+链接: https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom
+正文: Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy built around a unique advantage they can escalate.
 
 [来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-16 00:00]
 标题: Agents need master data management, and it needs them
 链接: https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them
 正文: AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized, accessible, and trustworthy.
 
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-16 13:00]
+[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-16 00:00]
+标题: The future of US consumer credit cards: Competing beyond the rewards race
+链接: https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race
+正文: As the rewards-based model reaches saturation, issuers need to evolve the ways in which they compete. Three new models could change the game.
+
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-16 21:34]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-16 13:00]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-16 21:34]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
