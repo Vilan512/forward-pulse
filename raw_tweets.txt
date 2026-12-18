@@ -1,5 +1,5 @@
-# ForwardPulse 原始情报收割 — 2026-12-18 18:31:31
-# 共计 26 条来自 7 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-18 22:33:36
+# 共计 30 条来自 7 个信息源
 
 [来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-18 13:10]
 标题: The Download: Changing Hollywood’s longevity narrative
@@ -24,14 +24,25 @@
 标题: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
 链接: https://huggingface.co/blog/qwen4-harness-adapters
 
-[来源: HuggingFace] [分类: 人工智能] [时间: 2026-12-17 19:24]
-标题: Adding segmentation and text-free pointing to vLLM for Molmo 3
-链接: https://huggingface.co/blog/allenai/molmo3-vllm
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-18 19:21]
+标题: GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试
+链接: https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok
+正文: Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra (Medium)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-18 19:00]
+标题: Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流
+链接: https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4
+正文: 作者分享自己的 Claude Code 使用循环：本地做规划，提交并推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。他说明云端会话可以拉下来，但正在运行的本地会话不能推上去；该能力面向 Pro、Max、Ultra、Team 和 Enterprise 席位。 🔗 阅读原文 via AIHOT · https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-18 16:36]
 标题: Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API
 链接: https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w
 正文: Google AI 宣布 Gemini Helium 当日起向全球推送。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-18 16:33]
+标题: Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型
+链接: https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp
+正文: Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z 🔗 阅读原文 via AIHOT · https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-18 16:22]
 标题: OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法
@@ -43,6 +54,11 @@
 链接: https://aihot.news/items/abk23wtff8x00mztbp95ucjyr
 正文: Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。 🔗 阅读原文 via AIHOT · https://aihot.news/items/abk23wtff8x00mztbp95ucjyr
 
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-18 11:30]
+标题: OpenAI 发布研究：测量人类对智能体主导 AI 研究的监督能力
+链接: https://aihot.news/items/u8268mrf29jh7zn490oofcc0l
+正文: OpenAI 发布内部调查报告，测量研究者对其 AI 智能体研究决策的监督和理解程度。基于对 4 月 1 日至 11 月 30 日的 150,000 个内部上下文窗口分析，Codex 做出的研究设计决策数量增长 16 倍，同期流量增长为 8 倍；20% 的研究对话包含至少一个智能体驱动的设计决策。 🔗 阅读原文 via AIHOT · https://aihot.news/items/u8268mrf29jh7zn490oofcc0l
+
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-18 08:00]
 标题: OpenAI 解析 ChatGPT Intelligent UI 的构建过程
 链接: https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0
@@ -52,6 +68,11 @@
 标题: OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频
 链接: https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy
 正文: OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-18 07:00]
+标题: Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行
+链接: https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r
+正文: Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。 🔗 阅读原文 via AIHOT · https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-18 07:00]
 标题: OpenAI 发布 GPT-Live-1.2 系统卡，评其生物化学能力为 High
@@ -74,21 +95,21 @@
 正文: 卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；作者强调复原的功劳 90% 属于圆明园研究者，并向郭黛姮先生及各研究团队致意。 🔗 阅读原文 via AIHOT · https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-18 00:00]
+标题: Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破
+链接: https://aihot.news/items/w2tm1yd5j8y17f085qas7n8aq
+正文: Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。 🔗 阅读原文 via AIHOT · https://aihot.news/items/w2tm1yd5j8y17f085qas7n8aq
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-18 00:00]
 标题: OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具
 链接: https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6
 正文: OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具，并利用客户研究、品牌规范和历史campaign来帮助规划、制作和衡量营销活动。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-17 21:05]
-标题: Suno 发布 Spin 实时改歌功能，iOS 与 Android 端已可用
-链接: https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm
-正文: Suno 发布新创作方式 Spin，用户可从预设情绪、流派或自己已有的歌曲出发，实时更换人声、节奏、歌词，像加配料一样叠加流派和乐器并调节强度，生成下一首歌曲。Spin 现已在 iOS 和 Android 应用上线，每个套餐每月包含独立的 Spin 配额，与歌曲 credits 分开计算。 🔗 阅读原文 via AIHOT · https://aihot.news/items/g6swewpgw7ej4hu4jhsbmwccm
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-18 00:00]
+标题: Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私
+链接: https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg
+正文: Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-17 20:13]
-标题: Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想
-链接: https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn
-正文: Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn
-
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-18 17:09]
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-18 22:22]
 标题: Prediction market odds of Lutnick leaving Commerce fall after Senate hearing
 链接: https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html
 正文: Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.
@@ -98,30 +119,30 @@
 链接: https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html
 正文: The central bank's famous "dot plot" faces an uncertain future.
 
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-18 14:48]
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-18 19:54]
 标题: New York Fed President Williams says AI-driven inflation likely will require higher interest rates
 链接: https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html
 正文: Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.
 
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-17 19:40]
-标题: Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat
-链接: https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html
-正文: The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.
-
 [来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-18 00:00]
-标题: Economic conditions outlook, 2026
-链接: https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook
-正文: Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its opportunities for growth.
+标题: Leading change at a legacy institution: Lessons from the World Bank
+链接: https://www.mckinsey.com/capabilities/people-and-organization/our-insights/leading-change-at-a-legacy-institution-lessons-from-the-world-bank
+正文: The World Bank’s goals have profound real-world impact, from wider access to electricity to better healthcare. Achieving them means transforming how people work, think, and make decisions every day.
 
 [来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-18 00:00]
 标题: China’s Rising Fashion Stars: From Domestic Champions to Global Challengers
 链接: https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers
 正文: For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new competitors.
 
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-18 18:31]
+[来源: McKinsey] [分类: 科技前沿] [时间: 2026-12-18 00:00]
+标题: Economic conditions outlook, 2026
+链接: https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook
+正文: Our latest survey on economic sentiment finds that technological change is increasingly top of mind for respondents—for both its potential risks and its opportunities for growth.
+
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-18 22:33]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-18 18:31]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-18 22:33]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
