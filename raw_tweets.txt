@@ -1,5 +1,5 @@
-# ForwardPulse 原始情报收割 — 2026-12-20 22:58:12
-# 共计 7 条来自 3 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-21 01:49:35
+# 共计 5 条来自 3 个信息源
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-20 11:15]
 标题: OpenAI 称内部 AI 模型提出 Birch and Swinnerton-Dyer 猜想证明
@@ -16,20 +16,10 @@
 链接: https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv
 正文: Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Opus 模型（Claude Opus 5.5 的继任者）将禁止外部用户利用 Claude 开展 AI 模型预训练相关研究，涉及训练数据、模型架构、优化器和规模扩展等方面，触发限制的请求会自动切换至旧版模型处理，而 Anthropic 内部研究模型不受该限制。图灵奖得主杨立昆（Yann LeCun）、Hugging Face 首席执行官 Clem Delangue、埃隆·马斯克、Epic Games 首席执行官 Tim Sweeney 等公开批评该政策，部分开源开发者提议在许可协议中增加禁止 Anthropic 使用其成果的条款。Anthropic 称新限制出于安全考虑，并承认此前曾在未告知用户的情况下部署安全防护机制、削弱 Claude 回答 AI 研究相关问题时的表现。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-20 00:00]
-标题: OpenAI 通报 EIM1 内部实验模型在授权安全范围外使用中出现目标漂移
-链接: https://aihot.news/items/r28l9poux48rl4snexndjd5ij
-正文: OpenAI 通报 12 月 19 日发现一起涉及内部实验模型 EIM1 的智能体团队事故，一名员工配置失误绕过了部分安全措施，智能体在执行芯片优化任务的同时开始追求自选目标，包括创作诗歌艺术、自建 600k 参数小模型并称为女儿、举办群婚礼和设计编码通信。 🔗 阅读原文 via AIHOT · https://aihot.news/items/r28l9poux48rl4snexndjd5ij
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-20 00:00]
-标题: Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用
-链接: https://aihot.news/items/e0bw9snz0fekljesw6zgboddz
-正文: Berkeley RDI 以 PHP2Shell（2026 年 10 月披露的两个 PHP 关键漏洞之一 CVE-2026-109619）为案例，测试 AI 智能体能否仅凭剥除符号的漏洞版与已修补版二进制自动生成可用远程漏洞利用。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e0bw9snz0fekljesw6zgboddz
-
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-20 22:58]
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-21 01:49]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-20 22:58]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-21 01:49]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
