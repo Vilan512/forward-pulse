@@ -1,5 +1,10 @@
-# ForwardPulse 原始情报收割 — 2026-12-21 18:26:15
-# 共计 16 条来自 6 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-22 01:07:22
+# 共计 25 条来自 6 个信息源
+
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-21 19:26]
+标题: Why biologists sense an AI reckoning ahead
+链接: https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/
+正文: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&nbsp;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.”&nbsp; They were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “trivialities” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X.&nbsp; But to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling. “It’s like somebody walked into your house and is walking around finding stuff that you haven’t found before, and pointing out all these problems,” he told me.&nbsp; He felt a mixture of awe and anxiety about his own relevance: “You’re like, okay, well—great that these problems are being pointed out. But can I still live here? Is this still my house or or am I going to get pushed out?” Anthropic’s decision to flood the zone clearly struck a nerve with biologists, who have been hearing for months from AI boosters—including the company’s CEO, Dario Amodei—that the progress seen in mathematics this year is now coming for their field too. Some biologists are skeptical, pointing to a hurdle they face that mathematicians don’t: Math results can be proved, on paper, but breakthroughs in life sciences usually require years of experimentation with cells, tissues, or living organisms. To know whether Claude is exceptionally good at generating scientific ideas, in other words, someone has to do
 
 [来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-21 13:10]
 标题: The Download: AI’s hidden methane problem and our hunt for young innovators
@@ -19,6 +24,51 @@
 标题: From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano
 链接: https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck
 
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 23:47]
+标题: Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制
+链接: https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68
+正文: Simon Willison 实测 Anthropic 发布的 Claude Sonnet 5.6 与 Claude Opus 5.6，价格与前任持平，订阅用户假期获 2x 用量上限和一次免费重置。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 22:31]
+标题: 美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用
+链接: https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo
+正文: 美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 22:25]
+标题: OpenAI 发布 GPT-Ada 并推出 Voyager 前沿模型合作计划
+链接: https://aihot.news/items/s8ir5burld0aj21bki911nd8d
+正文: OpenAI 在 GPT-6.3 Astra 发布十来天后推出新模型 GPT-Ada，并宣布 Voyager 计划，把内部前沿模型提前开放给 AMD、Shopify、Epic Games、Higgsfield 等首批合作伙伴。 🔗 阅读原文 via AIHOT · https://aihot.news/items/s8ir5burld0aj21bki911nd8d
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 21:39]
+标题: Claude Opus 5.6 在未公开数据的 RNA 设计任务上超过 57 名人类专家的最佳成绩
+链接: https://aihot.news/items/kff1c3pyqewm6sh7ygyr8kf5x
+正文: Rohan Paul 引用 Claude Opus 5.6 系统卡要点：在一项使用未公开数据的 RNA 设计任务上，Opus 5.6 平均约 20.2 分，超过 57 名人类专家中最佳者的 12.6 分，约为 Mythos 5.2（11.6 分）的 1.7 倍，但其生物安全过滤器会阻止大多数公开用户进行此类研究。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kff1c3pyqewm6sh7ygyr8kf5x
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 20:47]
+标题: Claude Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%
+链接: https://aihot.news/items/d32xun7jz77smzzsq3hb5e9md
+正文: Rohan Paul 解读 Claude Opus 5.6 系统卡：在 97 个未发表、每个约代表一个月协作工作量、无法通过搜索获得的研究问题上，Opus 5.6 得分 76.6%，Opus 5.5 为 38.9%，接近翻倍，难以用记忆答案解释；开启代码破译研究的发布过滤器后分数降至 65.2%。引用内容还提到该模型在 V8 漏洞利用、隐蔽破坏等安全评测中的表现。 🔗 阅读原文 via AIHOT · https://aihot.news/items/d32xun7jz77smzzsq3hb5e9md
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 20:20]
+标题: Meta 推出 Muse Network 让个人 Muse 智能体互相协作
+链接: https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx
+正文: Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 20:14]
+标题: Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”
+链接: https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr
+正文: Google 删除了 Google Cloud 博客上一篇承认 AI 搜索导致“更少的人”点击原文的文章，并称删除原因是文章框架过于宽泛、未反映官方 Search 指引，为此致歉。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 20:14]
+标题: Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter
+链接: https://aihot.news/items/dfzfouyd8mwieviqu7usm17or
+正文: OpenRouter 宣布 Anthropic 的 Claude Opus 5.6 与 Claude Sonnet 5.6 已上线，每 token 价格与 5.5 持平。转引数据显示，在 FrontierCode 2.0 medium effort 下，Anthropic 报告 Sonnet 得分从 15% 升至 47%，Opus 从 31% 升至 56%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dfzfouyd8mwieviqu7usm17or
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 19:58]
+标题: AWS 上线 Claude Opus 5.6 与 Claude Sonnet 5.6
+链接: https://aihot.news/items/attvrsannfot4r7ugul0182qb
+正文: AWS 宣布 Claude Opus 5.6 和 Claude Sonnet 5.6 在 Amazon Bedrock 及 Claude Platform on AWS 上线。 🔗 阅读原文 via AIHOT · https://aihot.news/items/attvrsannfot4r7ugul0182qb
+
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 16:00]
 标题: LangChain 报告：当前模型在真实 Agent 场景中的四类失当行为
 链接: https://aihot.news/items/stu8o4wxet5dvipmbogjerqjk
@@ -28,6 +78,11 @@
 标题: OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型
 链接: https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka
 正文: OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 12:00]
+标题: Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行
+链接: https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64
+正文: Anthropic 工程师 Addy Osmani 发文讲解如何用好刚发布的 Claude Opus 5.6，用同一提示词对比 Opus 5.5 与 Fable 5.2。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 07:00]
 标题: OpenAI 发布 GPT-Ada 系统卡附录：生化与网络安全评测及监控分析
@@ -49,30 +104,20 @@
 链接: https://aihot.news/items/l9wvdh59yiec8qo3p2syglj8f
 正文: Similarweb 追踪数据显示，ChatGPT 广告主数量在八个月内增长 300 倍，从 3 月底的 602 家增至 11 月 30 日的逾 18.1 万家。9 月新增 5.4 万家为峰值，此后每月仍新增约 4.5 万家，12 月 5 日已接近 18.7 万家。Greg Brockman 转发了这组数据。 🔗 阅读原文 via AIHOT · https://aihot.news/items/l9wvdh59yiec8qo3p2syglj8f
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 00:00]
-标题: OpenRouter 推出 :tee 加密推理，支持 16 个模型防止提供商读取提示词
-链接: https://aihot.news/items/whi6ys902o1e6z1rbb15foyuz
-正文: OpenRouter 推出 :tee 加密推理功能，在模型 slug 后加 :tee 或设置 provider.tee: true，请求只会路由到在可信执行环境（TEE）内运行模型的提供商，提供商无法读取提示词和回复。 🔗 阅读原文 via AIHOT · https://aihot.news/items/whi6ys902o1e6z1rbb15foyuz
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-21 21:47]
+标题: Christmas tree indicator points to cautious consumer spending
+链接: https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html
+正文: A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 00:00]
-标题: World Labs 发布 Martel：基于 Atlas 微调的持久化 3D 世界生成器
-链接: https://aihot.news/items/gx6lspo49o9rhcqcr72nmcfh9
-正文: World Labs 发布 Martel，在 Atlas 基础模型上微调，直接在 3D 中生成世界，而非像 Atlas 那样通过视图聚合构建场景。 🔗 阅读原文 via AIHOT · https://aihot.news/items/gx6lspo49o9rhcqcr72nmcfh9
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-21 00:00]
-标题: OpenHands 宣布加入 micro1 成为开源智能体团队
-链接: https://aihot.news/items/eybpokowtl7td795n1c5figlb
-正文: OpenHands 官方宣布加入 micro1，28 名 agentic SDLC 专家连同开源平台和企业客户一并加入，作为其 Open Source Agents 团队。 🔗 阅读原文 via AIHOT · https://aihot.news/items/eybpokowtl7td795n1c5figlb
-
-[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-21 16:36]
+[来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-21 21:05]
 标题: Capital One to buy Cars.com for about $993 million
 链接: https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html
 正文: The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.
 
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-21 18:26]
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-22 01:07]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-21 18:26]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-22 01:07]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
