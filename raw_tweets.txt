@@ -1,35 +1,30 @@
-# ForwardPulse 原始情报收割 — 2026-12-25 08:45:33
-# 共计 7 条来自 5 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-25 16:08:14
+# 共计 6 条来自 5 个信息源
 
-[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-24 10:00]
-标题: AI is giving people an extreme case of future shock
-链接: https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
-正文: Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the history profession. Following Hyman’s directions, Claude’s agents built out the program, identified possible speakers, drafted emails, and more. Hyman makes one thing clear: If he didn’t have AI tools, the conference would never have happened. He prioritizes his son above all, and his job gives him the autonomy to do so. Using Claude enabled him to bring value into the world while also preserving his leisure and his family bonds. A counterpoint—perhaps the most extreme counterpoint possible—to this story made headlines just a month later. An artificial-intelligence researcher named Jacob Coxon resigned from Anthropic, declaring on X that the leading AI labs are “racing straight to self-improving superintelligence and gambling with our lives.” Surprising some, Anthropic CEO Dario Amodei and then OpenAI CEO Sam Altman publicly agreed with Coxon and called for a slowdown in AI development.&nbsp; Some commentators saw that as a convenient ploy to offload responsibility for a deceleration that might come anyway if rising interest rates, data center cancellations, and worries about the AI firms’ mounting debts force the field to hit the brakes. Others saw industry calls for regulation as a strategy to control whatever rules end up being created and, for example, set up barriers to entry for competitors and upstarts.&nbsp; But clearly people in many corners of society believe that this technology poses very real threats. Our culture today is full of scary stories about the harms—some quite immediate—that it’s bringing into the world, including undermining education, killing critical thinking, destroying markets for art and design, exacerbating environ
+[来源: MIT_Tech] [分类: 科技前沿] [时间: 2026-12-25 10:00]
+标题: Tiny trackers are unlocking the lives of insects
+链接: https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/
+正文: In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north, traveling several hundred miles from Mexico. Daniels is among a growing number of researchers building a kind of internet of insects, powered by networks of tiny trackers attached to critters like butterflies and bumblebees. In an era when pollinator numbers are plummeting amid habitat destruction and climate change, even the smallest detail about how these organisms move could inform crucial conservation decisions. Although radio collars and GPS tags have followed migrating mammals and birds on their long treks through the wild for decades, until now the devices have simply been too large and heavy for insects. Daniels’s team is testing a new transmitter called BluMorpho, which weighs less than a grain of rice and sports a small solar panel and a two-inch antenna. The US Fish and Wildlife Service (USFWS) is using the same tags to track bumblebees near a recently restored prairie in Illinois. Building out this network has already created buzz. Biologists with the USFWS watched a bumblebee cross the Mississippi River 30 times in four days, which hints that it forages on one side of the river and nests on the other. Another traveled 14 miles in one day, the equivalent of a human traveling over 1,000 miles. Still, the devices aren’t perfect. BluMorpho trackers work like Apple AirTags, which means there has to be a Bluetooth-enabled smartphone nearby to capture an insect’s location. That makes following them through unpopulated areas difficult. And at $200 a pop, the tags aren’t cheap. The University of Florida has only 20 trackers, and the USFWS deploys just 18. That’s scant given the quadrillions of bugs in the US alone, but it’s en
+
+[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-25 14:49]
+标题: Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型
+链接: https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr
+正文: 月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr
 
 [来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-24 19:00]
 标题: Claude Code 演示 /batch 命令并行处理大型代码任务
 链接: https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2
 正文: Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-24 10:44]
-标题: JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件
-链接: https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok
-正文: JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。 🔗 阅读原文 via AIHOT · https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-24 09:00]
-标题: Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布
-链接: https://aihot.news/items/akjungtn94pzj8ltgnab0aroe
-正文: Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。 🔗 阅读原文 via AIHOT · https://aihot.news/items/akjungtn94pzj8ltgnab0aroe
-
 [来源: CNBC_Markets] [分类: 股票基金] [时间: 2026-12-24 16:34]
 标题: Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann
 链接: https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html
 正文: FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.
 
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-25 08:45]
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-25 16:08]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-25 08:45]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-25 16:08]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
