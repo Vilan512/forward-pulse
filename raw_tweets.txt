@@ -1,25 +1,10 @@
-# ForwardPulse 原始情报收割 — 2026-12-27 10:51:06
-# 共计 5 条来自 3 个信息源
+# ForwardPulse 原始情报收割 — 2026-12-27 17:12:03
+# 共计 2 条来自 2 个信息源
 
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-27 08:52]
-标题: Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明
-链接: https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q
-正文: Greg Brockman 转引 @danintheory 的消息，称 math 仓库于 2026 年 12 月 25 日做了更新，内容包括完整 Birch and Swinnerton-Dyer 猜想的证明以及一些相关理论发展。详情见 GitHub 仓库 openai/math 的 history.md。 🔗 阅读原文 via AIHOT · https://aihot.news/items/f8vjtnt0nj67d65oi8j1wfk7q
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-27 06:21]
-标题: Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词
-链接: https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9
-正文: Addy Osmani 提出，发现智能体出错时让它 shift left，把检查尽量前移到错误最早可被捕获的环节。例如智能体漏写权限检查时，让它写一个对缺少权限检查的 endpoint 必然失败的测试并接入 CI，下次智能体会在 review 前自行修复；类型或 lint 规则比测试更早暴露问题，复杂并发可用 TLA+ 在写代码前检查设计。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jpn8ed6cf833qc6c9c329g4a9
-
-[来源: AI_HOT] [分类: 人工智能] [时间: 2026-12-27 00:26]
-标题: Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查
-链接: https://aihot.news/items/w9m0euhjf1378mz2wduqduhak
-正文: Boris Cherny 分享一条适合大型存量代码库的提示词：让 Claude 查看每一个历史 bug 和回归，实现能防止它们的 CI 检查，优先使用类型和 lint 规则等简单检查，并迭代优化直到找到可防止约 90% 历史故障的护栏。作者称 Claude 难以达到 90%，但在 Claude Code 代码库上工作一夜后轻松达到了约 30-40%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/w9m0euhjf1378mz2wduqduhak
-
-[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-27 10:51]
+[来源: X/@sama] [分类: 人工智能] [时间: 2026-12-27 17:12]
 标题: Sam Altman: AGI timeline keeps accelerating
 正文: Just had a look at our latest internal benchmarks. The gap between current models and human-level reasoning on complex tasks is closing faster than any of our 2024 projections suggested. We might need to revisit what "AGI" even means before we get there.
 
-[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-27 10:51]
+[来源: X/@elaboratepool] [分类: 人工智能] [时间: 2026-12-27 17:12]
 标题: Satya Nadella: The next platform shift is embodied AI
 正文: We are entering the era where AI doesnt just generate text and images — it manipulates atoms. Robotics foundation models are where LLMs were in 2020. The companies that crack the sim-to-real transfer problem will define the next decade of manufacturing.
